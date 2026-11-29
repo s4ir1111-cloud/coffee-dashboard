@@ -1,70 +1,193 @@
 {
   "date": "2026-11-29",
-  "generated_at": "2026-11-29T07:46:08+05:00",
+  "generated_at": "2026-11-29T08:00:21+05:00",
   "summary": {
-    "revenue": 2849,
-    "orders": 9,
-    "avg_check": 317,
-    "yesterday_same_hour_revenue": 0,
-    "yesterday_same_hour_orders": 0,
-    "comparison_hour": "06",
-    "discount_pct": 23.3
+    "revenue": 6313,
+    "orders": 16,
+    "avg_check": 395,
+    "yesterday_same_hour_revenue": 35771,
+    "yesterday_same_hour_orders": 57,
+    "comparison_hour": "07",
+    "discount_pct": 18.7
   },
   "points": [
+    {
+      "name": "Европа",
+      "revenue": 1143,
+      "orders": 1,
+      "avg_check": 1143,
+      "yesterday_same_hour_revenue": 219,
+      "yesterday_same_hour_orders": 1
+    },
     {
       "name": "Океан",
       "revenue": 1046,
       "orders": 1,
       "avg_check": 1046,
-      "yesterday_same_hour_revenue": 0,
-      "yesterday_same_hour_orders": 0
+      "yesterday_same_hour_revenue": 4887,
+      "yesterday_same_hour_orders": 6
+    },
+    {
+      "name": "Прео",
+      "revenue": 707,
+      "orders": 1,
+      "avg_check": 707,
+      "yesterday_same_hour_revenue": 4444,
+      "yesterday_same_hour_orders": 6
     },
     {
       "name": "Новин",
       "revenue": 702,
       "orders": 3,
       "avg_check": 234,
-      "yesterday_same_hour_revenue": 0,
-      "yesterday_same_hour_orders": 0
+      "yesterday_same_hour_revenue": 1054,
+      "yesterday_same_hour_orders": 2
     },
     {
       "name": "Свердлова",
-      "revenue": 389,
+      "revenue": 648,
+      "orders": 3,
+      "avg_check": 216,
+      "yesterday_same_hour_revenue": 2375,
+      "yesterday_same_hour_orders": 2
+    },
+    {
+      "name": "Софилэнд",
+      "revenue": 578,
       "orders": 2,
-      "avg_check": 194,
-      "yesterday_same_hour_revenue": 0,
-      "yesterday_same_hour_orders": 0
+      "avg_check": 289,
+      "yesterday_same_hour_revenue": 259,
+      "yesterday_same_hour_orders": 1
     },
     {
       "name": "Гарден Кофе Тобольск",
-      "revenue": 264,
+      "revenue": 543,
+      "orders": 2,
+      "avg_check": 272,
+      "yesterday_same_hour_revenue": 1307,
+      "yesterday_same_hour_orders": 2
+    },
+    {
+      "name": "Домашний",
+      "revenue": 498,
       "orders": 1,
-      "avg_check": 264,
-      "yesterday_same_hour_revenue": 0,
-      "yesterday_same_hour_orders": 0
+      "avg_check": 498,
+      "yesterday_same_hour_revenue": 2001,
+      "yesterday_same_hour_orders": 3
     },
     {
       "name": "Советская",
       "revenue": 259,
       "orders": 1,
       "avg_check": 259,
-      "yesterday_same_hour_revenue": 0,
-      "yesterday_same_hour_orders": 0
+      "yesterday_same_hour_revenue": 2452,
+      "yesterday_same_hour_orders": 5
     },
     {
       "name": "Гарден Кофе Сургут",
       "revenue": 189,
       "orders": 1,
       "avg_check": 189,
-      "yesterday_same_hour_revenue": 0,
-      "yesterday_same_hour_orders": 0
+      "yesterday_same_hour_revenue": 3352,
+      "yesterday_same_hour_orders": 5
     }
   ],
-  "yesterday_same_hour_points": [],
+  "yesterday_same_hour_points": [
+    {
+      "name": "Океан",
+      "revenue": 4887,
+      "orders": 6
+    },
+    {
+      "name": "Прео",
+      "revenue": 4444,
+      "orders": 6
+    },
+    {
+      "name": "Калинка",
+      "revenue": 3816,
+      "orders": 3
+    },
+    {
+      "name": "Гарден Кофе Сургут",
+      "revenue": 3352,
+      "orders": 5
+    },
+    {
+      "name": "Мельникайте",
+      "revenue": 2650,
+      "orders": 6
+    },
+    {
+      "name": "Панорама",
+      "revenue": 2461,
+      "orders": 5
+    },
+    {
+      "name": "Советская",
+      "revenue": 2452,
+      "orders": 5
+    },
+    {
+      "name": "Свердлова",
+      "revenue": 2375,
+      "orders": 2
+    },
+    {
+      "name": "Домашний",
+      "revenue": 2001,
+      "orders": 3
+    },
+    {
+      "name": "Паруса",
+      "revenue": 1854,
+      "orders": 4
+    },
+    {
+      "name": "Гарден Кофе Тобольск",
+      "revenue": 1307,
+      "orders": 2
+    },
+    {
+      "name": "Новин",
+      "revenue": 1054,
+      "orders": 2
+    },
+    {
+      "name": "Видный",
+      "revenue": 777,
+      "orders": 3
+    },
+    {
+      "name": "Осипенко",
+      "revenue": 636,
+      "orders": 1
+    },
+    {
+      "name": "Арсиб",
+      "revenue": 620,
+      "orders": 1
+    },
+    {
+      "name": "Драмтеатр",
+      "revenue": 607,
+      "orders": 1
+    },
+    {
+      "name": "Софилэнд",
+      "revenue": 259,
+      "orders": 1
+    },
+    {
+      "name": "Европа",
+      "revenue": 219,
+      "orders": 1
+    }
+  ],
   "hourly": [
     {
       "hour": "07",
-      "revenue": 2849
+      "revenue": 6313
     }
   ],
   "weekly": [
@@ -269,15 +392,15 @@
       "day_name": "Вс",
       "day_label": "29",
       "date_label": "29.11",
-      "revenue": 2849
+      "revenue": 6488
     }
   ],
   "top_items": [
     {
       "name": "Капучино 350 мл",
       "group": "Кофе Терминал",
-      "qty": 23653.5,
-      "revenue": 7058299
+      "qty": 23655.5,
+      "revenue": 7058897
     },
     {
       "name": "Бленд Бариста 1 кг",
@@ -318,8 +441,8 @@
     {
       "name": "Флэт Уайт 350мл",
       "group": "Кофе Терминал",
-      "qty": 3930,
-      "revenue": 1485512
+      "qty": 3932,
+      "revenue": 1486270
     }
   ],
   "top_food": [
@@ -358,8 +481,8 @@
     {
       "name": "Капучино 350 мл",
       "group": "Кофе Терминал",
-      "qty": 23653.5,
-      "revenue": 7058299
+      "qty": 23655.5,
+      "revenue": 7058897
     },
     {
       "name": "Капучино 250 мл",
@@ -376,20 +499,20 @@
     {
       "name": "Флэт Уайт 350мл",
       "group": "Кофе Терминал",
-      "qty": 3930,
-      "revenue": 1485512
+      "qty": 3932,
+      "revenue": 1486270
     },
     {
       "name": "Раф Солёная карамель 350мл",
       "group": "Рафы 350",
-      "qty": 4210,
-      "revenue": 1422153
+      "qty": 4211,
+      "revenue": 1422492
     }
   ],
   "plan": {
     "summary": {
-      "mtd_revenue": 62961084,
-      "mtd_orders": 98930,
+      "mtd_revenue": 62964548,
+      "mtd_orders": 98937,
       "mtd_avg_check": 636,
       "plan_month": 85800000,
       "expected_to_date": 82940000,
@@ -413,8 +536,8 @@
       },
       {
         "name": "Свердлова",
-        "mtd_revenue": 4673821,
-        "mtd_orders": 6985,
+        "mtd_revenue": 4674080,
+        "mtd_orders": 6986,
         "mtd_avg_check": 669,
         "plan_month": 6100000,
         "expected_to_date": 5896667,
@@ -425,8 +548,8 @@
       },
       {
         "name": "Прео",
-        "mtd_revenue": 4442325,
-        "mtd_orders": 6457,
+        "mtd_revenue": 4443032,
+        "mtd_orders": 6458,
         "mtd_avg_check": 688,
         "plan_month": 6650000,
         "expected_to_date": 6428333,
@@ -521,12 +644,12 @@
       },
       {
         "name": "Гарден Кофе Тобольск",
-        "mtd_revenue": 3160222,
-        "mtd_orders": 4802,
+        "mtd_revenue": 3160501,
+        "mtd_orders": 4803,
         "mtd_avg_check": 658,
         "plan_month": 4350000,
         "expected_to_date": 4205000,
-        "pct_of_plan": 72.6,
+        "pct_of_plan": 72.7,
         "pct_vs_expected": 75.2,
         "avg_check_plan": 680,
         "pct_avg_check": 96.8
@@ -569,8 +692,8 @@
       },
       {
         "name": "Европа",
-        "mtd_revenue": 2297901,
-        "mtd_orders": 3548,
+        "mtd_revenue": 2299044,
+        "mtd_orders": 3549,
         "mtd_avg_check": 648,
         "plan_month": 3200000,
         "expected_to_date": 3093333,
@@ -593,12 +716,12 @@
       },
       {
         "name": "Домашний",
-        "mtd_revenue": 1838989,
-        "mtd_orders": 2969,
+        "mtd_revenue": 1839487,
+        "mtd_orders": 2970,
         "mtd_avg_check": 619,
         "plan_month": 2950000,
         "expected_to_date": 2851667,
-        "pct_of_plan": 62.3,
+        "pct_of_plan": 62.4,
         "pct_vs_expected": 64.5,
         "avg_check_plan": 658,
         "pct_avg_check": 94.1
@@ -617,8 +740,8 @@
       },
       {
         "name": "Софилэнд",
-        "mtd_revenue": 1704279,
-        "mtd_orders": 2880,
+        "mtd_revenue": 1704857,
+        "mtd_orders": 2882,
         "mtd_avg_check": 592,
         "plan_month": 2300000,
         "expected_to_date": 2223333,
