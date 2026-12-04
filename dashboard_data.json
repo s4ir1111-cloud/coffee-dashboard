@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T20:19:34+05:00",
+  "generated_at": "2026-12-04T20:24:52+05:00",
   "month_start": "2026-12-01",
   "sales_raw": {
     "data": [
@@ -965,6 +965,14 @@
         "UniqOrderId.OrdersCount": 3
       },
       {
+        "Department": "Гарден Кофе Сургут",
+        "DishDiscountSumInt": 682,
+        "DishSumInt": 838,
+        "HourOpen": "20",
+        "OrderType": "С собой",
+        "UniqOrderId.OrdersCount": 2
+      },
+      {
         "Department": "Гарден Кофе Тобольск",
         "DishDiscountSumInt": 1187,
         "DishSumInt": 1267,
@@ -1910,11 +1918,19 @@
       },
       {
         "Department": "Калинка",
-        "DishDiscountSumInt": 678,
-        "DishSumInt": 678,
+        "DishDiscountSumInt": 299,
+        "DishSumInt": 299,
+        "HourOpen": "20",
+        "OrderType": "На подносе (Киоск)",
+        "UniqOrderId.OrdersCount": 1
+      },
+      {
+        "Department": "Калинка",
+        "DishDiscountSumInt": 977,
+        "DishSumInt": 977,
         "HourOpen": "20",
         "OrderType": "С собой",
-        "UniqOrderId.OrdersCount": 1
+        "UniqOrderId.OrdersCount": 2
       },
       {
         "Department": "Мельникайте",
@@ -2987,6 +3003,14 @@
         "HourOpen": "19",
         "OrderType": "С собой",
         "UniqOrderId.OrdersCount": 8
+      },
+      {
+        "Department": "Панорама",
+        "DishDiscountSumInt": 299,
+        "DishSumInt": 299,
+        "HourOpen": "20",
+        "OrderType": "С собой",
+        "UniqOrderId.OrdersCount": 1
       },
       {
         "Department": "Паруса",
@@ -8126,9 +8150,9 @@
       },
       {
         "Department": "Гарден Кофе Сургут",
-        "DishDiscountSumInt": 285770,
-        "DishSumInt": 370223,
-        "UniqOrderId.OrdersCount": 405
+        "DishDiscountSumInt": 286452,
+        "DishSumInt": 371061,
+        "UniqOrderId.OrdersCount": 407
       },
       {
         "Department": "Гарден Кофе Тобольск",
@@ -8156,9 +8180,9 @@
       },
       {
         "Department": "Калинка",
-        "DishDiscountSumInt": 466685,
-        "DishSumInt": 520005,
-        "UniqOrderId.OrdersCount": 745
+        "DishDiscountSumInt": 467283,
+        "DishSumInt": 520603,
+        "UniqOrderId.OrdersCount": 747
       },
       {
         "Department": "Мельникайте",
@@ -8192,9 +8216,9 @@
       },
       {
         "Department": "Панорама",
-        "DishDiscountSumInt": 386581,
-        "DishSumInt": 435985,
-        "UniqOrderId.OrdersCount": 641
+        "DishDiscountSumInt": 386880,
+        "DishSumInt": 436284,
+        "UniqOrderId.OrdersCount": 642
       },
       {
         "Department": "Паруса",
@@ -8322,7 +8346,7 @@
         "DishSumInt": 0
       },
       {
-        "DishAmountInt": 2481,
+        "DishAmountInt": 2483,
         "DishGroup": "Молоко Капучино 350мл*",
         "DishName": "- *Молоко Капучино Б",
         "DishSumInt": 0
@@ -11154,10 +11178,10 @@
         "DishSumInt": 14013
       },
       {
-        "DishAmountInt": 15,
+        "DishAmountInt": 16,
         "DishGroup": "Фитнес",
         "DishName": "Борщ",
-        "DishSumInt": 4505
+        "DishSumInt": 4824
       },
       {
         "DishAmountInt": 1,
@@ -11556,10 +11580,10 @@
         "DishSumInt": 1645
       },
       {
-        "DishAmountInt": 2826,
+        "DishAmountInt": 2828,
         "DishGroup": "Кофе Терминал",
         "DishName": "Капучино 350 мл ",
-        "DishSumInt": 843136
+        "DishSumInt": 843734
       },
       {
         "DishAmountInt": 47,
@@ -12480,10 +12504,10 @@
         "DishSumInt": 28878
       },
       {
-        "DishAmountInt": 250,
+        "DishAmountInt": 251,
         "DishGroup": "Салаты и горячее",
         "DishName": "Паста с креветкой и черри",
-        "DishSumInt": 135390
+        "DishSumInt": 135909
       },
       {
         "DishAmountInt": 12,
@@ -13314,10 +13338,10 @@
         "DishSumInt": 0
       },
       {
-        "DishAmountInt": 307,
+        "DishAmountInt": 308,
         "DishGroup": "Кофе Терминал",
         "DishName": "Фильтр Кофе Безлимит",
-        "DishSumInt": 88466
+        "DishSumInt": 88765
       },
       {
         "DishAmountInt": 92,
@@ -13814,8 +13838,8 @@
         "OpenDate.Typed": "2026-12-03"
       },
       {
-        "DishDiscountSumInt": 1895932,
-        "DishSumInt": 2222854,
+        "DishDiscountSumInt": 1897511,
+        "DishSumInt": 2224589,
         "OpenDate.Typed": "2026-12-04"
       }
     ],
@@ -13825,8 +13849,8 @@
     "data": [
       {
         "discount_type": "",
-        "gross_sum": 1493037,
-        "net_sum": 1348416,
+        "gross_sum": 1493934,
+        "net_sum": 1349313,
         "discount_sum": 21914
       },
       {
