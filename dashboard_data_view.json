@@ -1,18 +1,48 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T05:52:00+05:00",
+  "generated_at": "2026-12-04T07:34:24+05:00",
   "summary": {
-    "revenue": 0,
-    "orders": 0,
-    "avg_check": 0,
+    "revenue": 1543,
+    "orders": 6,
+    "avg_check": 257,
     "yesterday_same_hour_revenue": 0,
     "yesterday_same_hour_orders": 0,
-    "comparison_hour": "04",
-    "discount_pct": null
+    "comparison_hour": "06",
+    "discount_pct": 17.2
   },
-  "points": [],
+  "points": [
+    {
+      "name": "Арсиб",
+      "revenue": 806,
+      "orders": 3,
+      "avg_check": 269,
+      "yesterday_same_hour_revenue": 0,
+      "yesterday_same_hour_orders": 0
+    },
+    {
+      "name": "Советская",
+      "revenue": 478,
+      "orders": 2,
+      "avg_check": 239,
+      "yesterday_same_hour_revenue": 0,
+      "yesterday_same_hour_orders": 0
+    },
+    {
+      "name": "Видный",
+      "revenue": 259,
+      "orders": 1,
+      "avg_check": 259,
+      "yesterday_same_hour_revenue": 0,
+      "yesterday_same_hour_orders": 0
+    }
+  ],
   "yesterday_same_hour_points": [],
-  "hourly": [],
+  "hourly": [
+    {
+      "hour": "07",
+      "revenue": 1543
+    }
+  ],
   "weekly": [
     {
       "date": "2026-12-01",
@@ -40,21 +70,21 @@
       "day_name": "Пт",
       "day_label": "4",
       "date_label": "04.12",
-      "revenue": 0
+      "revenue": 1543
     }
   ],
   "top_items": [
     {
       "name": "Капучино 350 мл",
       "group": "Кофе Терминал",
-      "qty": 2100,
-      "revenue": 627140
+      "qty": 2102,
+      "revenue": 627738
     },
     {
       "name": "Капучино 250 мл",
       "group": "Кофе Терминал",
-      "qty": 823,
-      "revenue": 196448
+      "qty": 824,
+      "revenue": 196697
     },
     {
       "name": "Латте 350 мл",
@@ -71,8 +101,8 @@
     {
       "name": "Флэт Уайт 350мл",
       "group": "Кофе Терминал",
-      "qty": 406,
-      "revenue": 153494
+      "qty": 407,
+      "revenue": 153873
     },
     {
       "name": "Шакшука",
@@ -129,14 +159,14 @@
     {
       "name": "Капучино 350 мл",
       "group": "Кофе Терминал",
-      "qty": 2100,
-      "revenue": 627140
+      "qty": 2102,
+      "revenue": 627738
     },
     {
       "name": "Капучино 250 мл",
       "group": "Кофе Терминал",
-      "qty": 823,
-      "revenue": 196448
+      "qty": 824,
+      "revenue": 196697
     },
     {
       "name": "Латте 350 мл",
@@ -147,20 +177,20 @@
     {
       "name": "Флэт Уайт 350мл",
       "group": "Кофе Терминал",
-      "qty": 406,
-      "revenue": 153494
+      "qty": 407,
+      "revenue": 153873
     },
     {
       "name": "Американо 250 мл",
       "group": "Кофе Терминал",
-      "qty": 395,
-      "revenue": 97925
+      "qty": 396,
+      "revenue": 98174
     }
   ],
   "plan": {
     "summary": {
-      "mtd_revenue": 5566982,
-      "mtd_orders": 9066,
+      "mtd_revenue": 5568525,
+      "mtd_orders": 9072,
       "mtd_avg_check": 614,
       "plan_month": 85800000,
       "expected_to_date": 11070968,
@@ -220,39 +250,39 @@
       },
       {
         "name": "Советская",
-        "mtd_revenue": 330847,
-        "mtd_orders": 577,
-        "mtd_avg_check": 573,
+        "mtd_revenue": 331325,
+        "mtd_orders": 579,
+        "mtd_avg_check": 572,
         "plan_month": 4550000,
         "expected_to_date": 587097,
         "pct_of_plan": 7.3,
         "pct_vs_expected": 56.4,
         "avg_check_plan": 591,
-        "pct_avg_check": 97.0
+        "pct_avg_check": 96.8
       },
       {
         "name": "Видный",
-        "mtd_revenue": 327015,
-        "mtd_orders": 473,
-        "mtd_avg_check": 691,
+        "mtd_revenue": 327274,
+        "mtd_orders": 474,
+        "mtd_avg_check": 690,
         "plan_month": 5200000,
         "expected_to_date": 670968,
         "pct_of_plan": 6.3,
-        "pct_vs_expected": 48.7,
+        "pct_vs_expected": 48.8,
         "avg_check_plan": 700,
-        "pct_avg_check": 98.7
+        "pct_avg_check": 98.6
       },
       {
         "name": "Арсиб",
-        "mtd_revenue": 299812,
-        "mtd_orders": 518,
-        "mtd_avg_check": 579,
+        "mtd_revenue": 300618,
+        "mtd_orders": 521,
+        "mtd_avg_check": 577,
         "plan_month": 3150000,
         "expected_to_date": 406452,
         "pct_of_plan": 9.5,
-        "pct_vs_expected": 73.8,
+        "pct_vs_expected": 74.0,
         "avg_check_plan": 560,
-        "pct_avg_check": 103.4
+        "pct_avg_check": 103.0
       },
       {
         "name": "Панорама",
