@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T22:26:40+05:00",
+  "generated_at": "2026-12-04T22:40:49+05:00",
   "month_start": "2026-12-01",
   "sales_raw": {
     "data": [
@@ -1966,6 +1966,14 @@
       },
       {
         "Department": "Калинка",
+        "DishDiscountSumInt": 1107,
+        "DishSumInt": 1127,
+        "HourOpen": "16",
+        "OrderType": "С собой*",
+        "UniqOrderId.OrdersCount": 1
+      },
+      {
+        "Department": "Калинка",
         "DishDiscountSumInt": 379,
         "DishSumInt": 379,
         "HourOpen": "17",
@@ -2838,11 +2846,11 @@
       },
       {
         "Department": "Океан",
-        "DishDiscountSumInt": 6127,
-        "DishSumInt": 6409,
+        "DishDiscountSumInt": 6506,
+        "DishSumInt": 6788,
         "HourOpen": "22",
         "OrderType": "С собой",
-        "UniqOrderId.OrdersCount": 8
+        "UniqOrderId.OrdersCount": 9
       },
       {
         "Department": "Осипенко",
@@ -8396,9 +8404,9 @@
       },
       {
         "Department": "Калинка",
-        "DishDiscountSumInt": 478261,
-        "DishSumInt": 538244,
-        "UniqOrderId.OrdersCount": 767
+        "DishDiscountSumInt": 479368,
+        "DishSumInt": 539371,
+        "UniqOrderId.OrdersCount": 768
       },
       {
         "Department": "Мельникайте",
@@ -8420,9 +8428,9 @@
       },
       {
         "Department": "Океан",
-        "DishDiscountSumInt": 603236,
-        "DishSumInt": 680568,
-        "UniqOrderId.OrdersCount": 987
+        "DishDiscountSumInt": 603615,
+        "DishSumInt": 680947,
+        "UniqOrderId.OrdersCount": 988
       },
       {
         "Department": "Осипенко",
@@ -8862,7 +8870,7 @@
         "DishSumInt": 0
       },
       {
-        "DishAmountInt": 475,
+        "DishAmountInt": 476,
         "DishGroup": "Молоко Флэт Уайт 350мл",
         "DishName": "- *Молоко Флэт Уайт_б",
         "DishSumInt": 0
@@ -11370,10 +11378,10 @@
         "DishSumInt": 2301
       },
       {
-        "DishAmountInt": 167,
+        "DishAmountInt": 168,
         "DishGroup": "Блины и сырники",
         "DishName": "Блинчики с ветчиной ",
-        "DishSumInt": 58593
+        "DishSumInt": 58942
       },
       {
         "DishAmountInt": 30,
@@ -12360,10 +12368,10 @@
         "DishSumInt": 499
       },
       {
-        "DishAmountInt": 104,
+        "DishAmountInt": 105,
         "DishGroup": "Завтраки",
         "DishName": "Ливанский завтрак (с болгарским перцем)",
-        "DishSumInt": 42516
+        "DishSumInt": 42925
       },
       {
         "DishAmountInt": 66,
@@ -13542,10 +13550,10 @@
         "DishSumInt": 987
       },
       {
-        "DishAmountInt": 100,
+        "DishAmountInt": 101,
         "DishGroup": "Салаты и горячее",
         "DishName": "Тыквенный суп",
-        "DishSumInt": 36900
+        "DishSumInt": 37269
       },
       {
         "DishAmountInt": 10,
@@ -13638,10 +13646,10 @@
         "DishSumInt": 279
       },
       {
-        "DishAmountInt": 539,
+        "DishAmountInt": 540,
         "DishGroup": "Кофе Терминал",
         "DishName": "Флэт Уайт 350мл ",
-        "DishSumInt": 203741
+        "DishSumInt": 204120
       },
       {
         "DishAmountInt": 39,
@@ -14096,8 +14104,8 @@
         "OpenDate.Typed": "2026-12-03"
       },
       {
-        "DishDiscountSumInt": 2012861,
-        "DishSumInt": 2371394,
+        "DishDiscountSumInt": 2014347,
+        "DishSumInt": 2372900,
         "OpenDate.Typed": "2026-12-04"
       }
     ],
@@ -14107,8 +14115,8 @@
     "data": [
       {
         "discount_type": "",
-        "gross_sum": 1605000,
-        "net_sum": 1442835,
+        "gross_sum": 1605379,
+        "net_sum": 1443214,
         "discount_sum": 23749
       },
       {
@@ -14155,9 +14163,9 @@
       },
       {
         "discount_type": "iikoCard5 Бонусы Гости",
-        "gross_sum": 292666,
-        "net_sum": 228104,
-        "discount_sum": 41764
+        "gross_sum": 293793,
+        "net_sum": 229211,
+        "discount_sum": 41784
       },
       {
         "discount_type": "iikoCard5 Бонусы Гости, Кофе по сниженной цене",
