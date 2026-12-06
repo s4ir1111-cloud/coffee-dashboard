@@ -1,9 +1,26 @@
 {
   "date": "2026-12-06",
-  "generated_at": "2026-12-06T05:55:28+05:00",
+  "generated_at": "2026-12-06T07:37:46+05:00",
   "month_start": "2026-12-01",
   "sales_raw": {
-    "data": [],
+    "data": [
+      {
+        "Department": "Свердлова",
+        "DishDiscountSumInt": 229,
+        "DishSumInt": 229,
+        "HourOpen": "07",
+        "OrderType": "С собой",
+        "UniqOrderId.OrdersCount": 1
+      },
+      {
+        "Department": "Советская",
+        "DishDiscountSumInt": 414,
+        "DishSumInt": 628,
+        "HourOpen": "07",
+        "OrderType": "С собой",
+        "UniqOrderId.OrdersCount": 2
+      }
+    ],
     "summary": []
   },
   "sales_yesterday_raw": {
@@ -4073,15 +4090,15 @@
       },
       {
         "Department": "Свердлова",
-        "DishDiscountSumInt": 730559,
-        "DishSumInt": 881803,
-        "UniqOrderId.OrdersCount": 1113
+        "DishDiscountSumInt": 730788,
+        "DishSumInt": 882032,
+        "UniqOrderId.OrdersCount": 1114
       },
       {
         "Department": "Советская",
-        "DishDiscountSumInt": 544513,
-        "DishSumInt": 611718,
-        "UniqOrderId.OrdersCount": 901
+        "DishDiscountSumInt": 544927,
+        "DishSumInt": 612346,
+        "UniqOrderId.OrdersCount": 903
       },
       {
         "Department": "Софилэнд",
@@ -4185,7 +4202,7 @@
         "DishSumInt": 0
       },
       {
-        "DishAmountInt": 3198,
+        "DishAmountInt": 3199,
         "DishGroup": "Молоко Капучино 350мл*",
         "DishName": "- *Молоко Капучино Б",
         "DishSumInt": 0
@@ -4497,7 +4514,7 @@
         "DishSumInt": 0
       },
       {
-        "DishAmountInt": 430,
+        "DishAmountInt": 431,
         "DishGroup": "Молоко Флэт Уайт 250мл",
         "DishName": "- *Молоко Флэт Уайт_м",
         "DishSumInt": 0
@@ -4959,10 +4976,10 @@
         "DishSumInt": 1700
       },
       {
-        "DishAmountInt": 22,
+        "DishAmountInt": 23,
         "DishGroup": "Молоко Флэт Уайт 250мл",
         "DishName": "- Безлактозное Флэт Уайт_м",
-        "DishSumInt": 1100
+        "DishSumInt": 1150
       },
       {
         "DishAmountInt": 1,
@@ -7581,10 +7598,10 @@
         "DishSumInt": 2303
       },
       {
-        "DishAmountInt": 3642,
+        "DishAmountInt": 3643,
         "DishGroup": "Кофе Терминал",
         "DishName": "Капучино 350 мл ",
-        "DishSumInt": 1086570
+        "DishSumInt": 1086869
       },
       {
         "DishAmountInt": 58,
@@ -7911,10 +7928,10 @@
         "DishSumInt": 49
       },
       {
-        "DishAmountInt": 146,
+        "DishAmountInt": 147,
         "DishGroup": "Десерты Терминал",
         "DishName": "Круассан ",
-        "DishSumInt": 33624
+        "DishSumInt": 33853
       },
       {
         "DishAmountInt": 3,
@@ -9441,10 +9458,10 @@
         "DishSumInt": 2952
       },
       {
-        "DishAmountInt": 493,
+        "DishAmountInt": 494,
         "DishGroup": "Кофе Терминал",
         "DishName": "Флэт Уайт 250мл ",
-        "DishSumInt": 137427
+        "DishSumInt": 137706
       },
       {
         "DishAmountInt": 10,
@@ -9937,12 +9954,36 @@
         "DishDiscountSumInt": 2458715,
         "DishSumInt": 2737862,
         "OpenDate.Typed": "2026-12-05"
+      },
+      {
+        "DishDiscountSumInt": 643,
+        "DishSumInt": 857,
+        "OpenDate.Typed": "2026-12-06"
       }
     ],
     "summary": []
   },
   "discounts_raw": {
-    "data": [],
+    "data": [
+      {
+        "discount_type": "",
+        "gross_sum": 229,
+        "net_sum": 229,
+        "discount_sum": 0
+      },
+      {
+        "discount_type": "iikoCard5 Бонусы Гости, Кофе по сниженной цене",
+        "gross_sum": 329,
+        "net_sum": 155,
+        "discount_sum": 174
+      },
+      {
+        "discount_type": "Кофе по сниженной цене",
+        "gross_sum": 299,
+        "net_sum": 259,
+        "discount_sum": 40
+      }
+    ],
     "summary": []
   }
 }
