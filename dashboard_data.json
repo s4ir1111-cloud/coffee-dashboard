@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "generated_at": "2026-12-06T07:51:55+05:00",
+  "generated_at": "2026-12-06T08:06:03+05:00",
   "month_start": "2026-12-01",
   "sales_raw": {
     "data": [
@@ -29,6 +29,14 @@
         "UniqOrderId.OrdersCount": 1
       },
       {
+        "Department": "Новин",
+        "DishDiscountSumInt": 211,
+        "DishSumInt": 678,
+        "HourOpen": "07",
+        "OrderType": "С собой",
+        "UniqOrderId.OrdersCount": 1
+      },
+      {
         "Department": "Панорама",
         "DishDiscountSumInt": 489,
         "DishSumInt": 489,
@@ -38,8 +46,16 @@
       },
       {
         "Department": "Паруса",
-        "DishDiscountSumInt": 216,
-        "DishSumInt": 309,
+        "DishDiscountSumInt": 646,
+        "DishSumInt": 798,
+        "HourOpen": "07",
+        "OrderType": "С собой",
+        "UniqOrderId.OrdersCount": 2
+      },
+      {
+        "Department": "Преображенский",
+        "DishDiscountSumInt": 708,
+        "DishSumInt": 748,
         "HourOpen": "07",
         "OrderType": "С собой",
         "UniqOrderId.OrdersCount": 1
@@ -62,11 +78,11 @@
       },
       {
         "Department": "Софилэнд",
-        "DishDiscountSumInt": 1095,
-        "DishSumInt": 1724,
+        "DishDiscountSumInt": 1354,
+        "DishSumInt": 2023,
         "HourOpen": "07",
         "OrderType": "С собой",
-        "UniqOrderId.OrdersCount": 2
+        "UniqOrderId.OrdersCount": 3
       }
     ],
     "summary": []
@@ -4102,9 +4118,9 @@
       },
       {
         "Department": "Новин",
-        "DishDiscountSumInt": 525576,
-        "DishSumInt": 605972,
-        "UniqOrderId.OrdersCount": 747
+        "DishDiscountSumInt": 525787,
+        "DishSumInt": 606650,
+        "UniqOrderId.OrdersCount": 748
       },
       {
         "Department": "Океан",
@@ -4126,15 +4142,15 @@
       },
       {
         "Department": "Паруса",
-        "DishDiscountSumInt": 502311,
-        "DishSumInt": 587866,
-        "UniqOrderId.OrdersCount": 755
+        "DishDiscountSumInt": 502741,
+        "DishSumInt": 588355,
+        "UniqOrderId.OrdersCount": 756
       },
       {
         "Department": "Преображенский",
-        "DishDiscountSumInt": 720175,
-        "DishSumInt": 793741,
-        "UniqOrderId.OrdersCount": 1058
+        "DishDiscountSumInt": 720883,
+        "DishSumInt": 794489,
+        "UniqOrderId.OrdersCount": 1059
       },
       {
         "Department": "Свердлова",
@@ -4150,9 +4166,9 @@
       },
       {
         "Department": "Софилэнд",
-        "DishDiscountSumInt": 329698,
-        "DishSumInt": 389147,
-        "UniqOrderId.OrdersCount": 539
+        "DishDiscountSumInt": 329957,
+        "DishSumInt": 389446,
+        "UniqOrderId.OrdersCount": 540
       }
     ],
     "summary": []
@@ -4160,7 +4176,7 @@
   "top_items_raw": {
     "data": [
       {
-        "DishAmountInt": 602,
+        "DishAmountInt": 603,
         "DishGroup": "Кофе (молоко) комбо-завт",
         "DishName": "*Молоко 170 мл (Кофе 250 мл)",
         "DishSumInt": 0
@@ -4250,7 +4266,7 @@
         "DishSumInt": 0
       },
       {
-        "DishAmountInt": 3202,
+        "DishAmountInt": 3203,
         "DishGroup": "Молоко Капучино 350мл*",
         "DishName": "- *Молоко Капучино Б",
         "DishSumInt": 0
@@ -4298,7 +4314,7 @@
         "DishSumInt": 0
       },
       {
-        "DishAmountInt": 908,
+        "DishAmountInt": 909,
         "DishGroup": "Молоко Латте 350мл*",
         "DishName": "- *Молоко Латте 350 мл",
         "DishSumInt": 0
@@ -4556,7 +4572,7 @@
         "DishSumInt": 0
       },
       {
-        "DishAmountInt": 582,
+        "DishAmountInt": 583,
         "DishGroup": "Молоко Флэт Уайт 350мл",
         "DishName": "- *Молоко Флэт Уайт_б",
         "DishSumInt": 0
@@ -5588,7 +5604,7 @@
         "DishSumInt": 240
       },
       {
-        "DishAmountInt": 562,
+        "DishAmountInt": 563,
         "DishGroup": "Сиропы",
         "DishName": "- Сахарный сироп 10 мл",
         "DishSumInt": 0
@@ -5828,10 +5844,10 @@
         "DishSumInt": 240
       },
       {
-        "DishAmountInt": 3,
+        "DishAmountInt": 4,
         "DishGroup": "Молоко Капучино 350мл*",
         "DishName": "- Сливки Капучино Б",
-        "DishSumInt": 240
+        "DishSumInt": 320
       },
       {
         "DishAmountInt": 1,
@@ -6206,7 +6222,7 @@
         "DishSumInt": 343
       },
       {
-        "DishAmountInt": 465,
+        "DishAmountInt": 466,
         "DishGroup": "*Кофе к комбо",
         "DishName": "- капучино 250 мл ",
         "DishSumInt": 0
@@ -7646,10 +7662,10 @@
         "DishSumInt": 2303
       },
       {
-        "DishAmountInt": 3646,
+        "DishAmountInt": 3648,
         "DishGroup": "Кофе Терминал",
         "DishName": "Капучино 350 мл ",
-        "DishSumInt": 1087766
+        "DishSumInt": 1088364
       },
       {
         "DishAmountInt": 58,
@@ -7898,10 +7914,10 @@
         "DishSumInt": 21090
       },
       {
-        "DishAmountInt": 259,
+        "DishAmountInt": 260,
         "DishGroup": "Завтраки",
         "DishName": "Комбо завтрак Шерлока ",
-        "DishSumInt": 127541
+        "DishSumInt": 128030
       },
       {
         "DishAmountInt": 27,
@@ -8138,10 +8154,10 @@
         "DishSumInt": 0
       },
       {
-        "DishAmountInt": 1039,
+        "DishAmountInt": 1040,
         "DishGroup": "Кофе Терминал",
         "DishName": "Латте 350 мл ",
-        "DishSumInt": 310261
+        "DishSumInt": 310560
       },
       {
         "DishAmountInt": 53,
@@ -9452,10 +9468,10 @@
         "DishSumInt": 2514
       },
       {
-        "DishAmountInt": 99,
+        "DishAmountInt": 100,
         "DishGroup": "Десерты Терминал",
         "DishName": "Улитка шоколад-фундук ",
-        "DishSumInt": 36531
+        "DishSumInt": 36900
       },
       {
         "DishAmountInt": 2,
@@ -9524,10 +9540,10 @@
         "DishSumInt": 279
       },
       {
-        "DishAmountInt": 658,
+        "DishAmountInt": 659,
         "DishGroup": "Кофе Терминал",
         "DishName": "Флэт Уайт 350мл ",
-        "DishSumInt": 248742
+        "DishSumInt": 249121
       },
       {
         "DishAmountInt": 49,
@@ -10004,8 +10020,8 @@
         "OpenDate.Typed": "2026-12-05"
       },
       {
-        "DishDiscountSumInt": 4645,
-        "DishSumInt": 5701,
+        "DishDiscountSumInt": 6253,
+        "DishSumInt": 7915,
         "OpenDate.Typed": "2026-12-06"
       }
     ],
@@ -10026,16 +10042,22 @@
         "discount_sum": 93
       },
       {
+        "discount_type": "iikoCard5 Бонусы Гости",
+        "gross_sum": 489,
+        "net_sum": 430,
+        "discount_sum": 59
+      },
+      {
         "discount_type": "iikoCard5 Бонусы Гости, Кофе по сниженной цене",
-        "gross_sum": 329,
-        "net_sum": 155,
-        "discount_sum": 174
+        "gross_sum": 1007,
+        "net_sum": 366,
+        "discount_sum": 641
       },
       {
         "discount_type": "Кофе по сниженной цене",
-        "gross_sum": 2661,
-        "net_sum": 1872,
-        "discount_sum": 320
+        "gross_sum": 3708,
+        "net_sum": 2839,
+        "discount_sum": 400
       }
     ],
     "summary": []
