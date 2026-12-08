@@ -1,14 +1,14 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T07:57:54+05:00",
+  "generated_at": "2026-12-08T07:58:18+05:00",
   "summary": {
-    "revenue": 28965,
-    "orders": 71,
-    "avg_check": 408,
+    "revenue": 31476,
+    "orders": 74,
+    "avg_check": 425,
     "yesterday_same_hour_revenue": 0,
     "yesterday_same_hour_orders": 0,
     "comparison_hour": "06",
-    "discount_pct": 17.1
+    "discount_pct": 16.5
   },
   "points": [
     {
@@ -24,6 +24,14 @@
       "revenue": 2575,
       "orders": 4,
       "avg_check": 644,
+      "yesterday_same_hour_revenue": 0,
+      "yesterday_same_hour_orders": 0
+    },
+    {
+      "name": "Гарден Кофе Тобольск",
+      "revenue": 2511,
+      "orders": 3,
+      "avg_check": 837,
       "yesterday_same_hour_revenue": 0,
       "yesterday_same_hour_orders": 0
     },
@@ -168,7 +176,7 @@
   "hourly": [
     {
       "hour": "07",
-      "revenue": 28965
+      "revenue": 31476
     }
   ],
   "weekly": [
@@ -226,7 +234,7 @@
       "day_name": "Вт",
       "day_label": "8",
       "date_label": "08.12",
-      "revenue": 28965
+      "revenue": 31476
     }
   ],
   "top_items": [
@@ -251,20 +259,20 @@
     {
       "name": "Латте 350 мл",
       "group": "Кофе Терминал",
-      "qty": 1498,
-      "revenue": 447382
+      "qty": 1499,
+      "revenue": 447681
     },
     {
       "name": "Комбо завтрак Бариста",
       "group": "Завтраки",
-      "qty": 787,
-      "revenue": 416823
+      "qty": 789,
+      "revenue": 417881
     },
     {
       "name": "Скрембл с форелью",
       "group": "Завтраки",
-      "qty": 576,
-      "revenue": 360754
+      "qty": 577,
+      "revenue": 361383
     },
     {
       "name": "Флэт Уайт 350мл",
@@ -289,14 +297,14 @@
     {
       "name": "Комбо завтрак Бариста",
       "group": "Завтраки",
-      "qty": 787,
-      "revenue": 416823
+      "qty": 789,
+      "revenue": 417881
     },
     {
       "name": "Скрембл с форелью",
       "group": "Завтраки",
-      "qty": 576,
-      "revenue": 360754
+      "qty": 577,
+      "revenue": 361383
     },
     {
       "name": "Драник с форелью",
@@ -327,8 +335,8 @@
     {
       "name": "Латте 350 мл",
       "group": "Кофе Терминал",
-      "qty": 1498,
-      "revenue": 447382
+      "qty": 1499,
+      "revenue": 447681
     },
     {
       "name": "Флэт Уайт 350мл",
@@ -345,8 +353,8 @@
   ],
   "plan": {
     "summary": {
-      "mtd_revenue": 13967785,
-      "mtd_orders": 21710,
+      "mtd_revenue": 13970296,
+      "mtd_orders": 21713,
       "mtd_avg_check": 643,
       "plan_month": 85800000,
       "expected_to_date": 22141935,
@@ -441,6 +449,18 @@
         "pct_avg_check": 106.6
       },
       {
+        "name": "Гарден Кофе Тобольск",
+        "mtd_revenue": 718618,
+        "mtd_orders": 1081,
+        "mtd_avg_check": 665,
+        "plan_month": 4350000,
+        "expected_to_date": 1122581,
+        "pct_of_plan": 16.5,
+        "pct_vs_expected": 64.0,
+        "avg_check_plan": 680,
+        "pct_avg_check": 97.8
+      },
+      {
         "name": "Советская",
         "mtd_revenue": 716195,
         "mtd_orders": 1185,
@@ -451,18 +471,6 @@
         "pct_vs_expected": 61.0,
         "avg_check_plan": 591,
         "pct_avg_check": 102.2
-      },
-      {
-        "name": "Гарден Кофе Тобольск",
-        "mtd_revenue": 716107,
-        "mtd_orders": 1078,
-        "mtd_avg_check": 664,
-        "plan_month": 4350000,
-        "expected_to_date": 1122581,
-        "pct_of_plan": 16.5,
-        "pct_vs_expected": 63.8,
-        "avg_check_plan": 680,
-        "pct_avg_check": 97.6
       },
       {
         "name": "Паруса",
