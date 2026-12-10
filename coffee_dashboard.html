@@ -208,10 +208,17 @@
     box-shadow:0 8px 30px rgba(0,0,0,.55);font-size:12px;text-align:center;
   }
 
-  #day-filter{color-scheme:dark;max-width:100%;padding:7px;border-radius:8px;
+  #day-filter,#period-mode,#period-from,#period-to{color-scheme:dark;max-width:100%;padding:7px;border-radius:8px;
     border:1px solid var(--border);background:var(--card2);color:var(--text);font:inherit;}
+  #period-custom:not([hidden]){display:flex;align-items:center;gap:6px;flex-wrap:wrap;}
   #day-status{color:var(--muted);font-size:13px;}
   body.day-unavailable :is(.summary,.section-title,.tables-row,.bottom-row){display:none;}
+  body.period-view .summary{grid-template-columns:repeat(2,minmax(0,1fr));}
+  body.period-view .summary .card:nth-child(n+3),
+  body.period-view .tables-row :is(th,td):nth-child(n+5),
+  body.period-view .bottom-row > :not(:first-child),
+  body.period-view :is(#sum-yesterday-hour,#sum-yesterday-orders){display:none;}
+  body.period-view .bottom-row{grid-template-columns:1fr;}
   @media (max-width:700px){
     html,body{height:auto;min-height:100%;width:100%;overflow-x:hidden;overflow-y:auto;}
     body{padding:calc(10px + env(safe-area-inset-top)) 10px calc(14px + env(safe-area-inset-bottom));gap:10px;}
@@ -220,7 +227,7 @@
     .logo-sub{font-size:8px;letter-spacing:1.2px;}
     header .clock{font-size:23px;letter-spacing:1px;}
     #filter-wrap{grid-column:1 / -1;justify-content:stretch!important;gap:8px!important;flex-wrap:wrap;}
-    #day-filter{font-size:16px;}
+    #day-filter,#period-mode,#period-from,#period-to{font-size:16px;}
     #filter-btn,#plans-upload-wrap{flex:1 1 0;}
     #filter-btn,.plans-upload-btn{width:100%;padding:10px 8px!important;font-size:13px!important;}
     #filter-panel{position:fixed!important;top:120px!important;left:10px!important;right:10px!important;width:auto!important;transform:none!important;max-height:70vh;overflow:auto;}
@@ -271,6 +278,11 @@
     <div class="logo-sub">Продажи кофеен · онлайн-дашборд</div>
   </div>
   <div id="filter-wrap" style="position:relative;display:flex;align-items:center;gap:4px;">
+    <select id="period-mode" aria-label="Период продаж">
+      <option value="day">День</option><option value="week">Неделя</option>
+      <option value="month">Месяц</option><option value="year">Год</option>
+      <option value="custom">Произвольный период</option>
+    </select>
     <input id="day-filter" type="date" aria-label="День продаж">
     <button id="day-today" class="plans-upload-btn" type="button" hidden>Сегодня</button>
     <button id="filter-btn" onclick="toggleFilterPanel()" style="
@@ -303,18 +315,23 @@
   <div class="clock" id="clock">--:--:--</div>
 </header>
 
+<div id="period-custom" hidden>
+  <label>С <input id="period-from" type="date"></label>
+  <label>по <input id="period-to" type="date"></label>
+  <button id="period-apply" class="plans-upload-btn" type="button">Показать</button>
+</div>
 <div id="plans-toast" class="plans-toast"></div>
 <div id="day-status" role="status" hidden></div>
 
 <section class="summary">
   <div class="card">
-    <div class="label">Выручка за день</div>
+    <div class="label" id="revenue-label">Выручка за день</div>
     <div class="value" id="sum-revenue">—</div>
     <div class="sub" id="sum-date">—</div>
     <div class="sub" id="sum-yesterday-hour">Вчера: —</div>
   </div>
   <div class="card">
-    <div class="label">Заказов за день</div>
+    <div class="label" id="orders-label">Заказов за день</div>
     <div class="value" id="sum-orders">—</div>
     <div class="sub" id="sum-avg">—</div>
     <div class="sub" id="sum-yesterday-orders">Вчера: —</div>
@@ -761,6 +778,12 @@
   }
 
   function renderFiltered(data){
+    const period = data.period;
+    document.body.classList.toggle('period-view', !!period);
+    document.getElementById('revenue-label').textContent = period ? 'Выручка за период' : 'Выручка за день';
+    document.getElementById('orders-label').textContent = period ? 'Заказов за период' : 'Заказов за день';
+    document.querySelector('.section-title').textContent = period
+      ? 'Продажи по точкам за период' : 'Продажи по точкам · план/факт с начала месяца';
     const points = selectedStores.size === 0
       ? data.points
       : data.points.filter(p => selectedStores.has(p.name));
@@ -774,8 +797,8 @@
     const totalOrders = points.reduce((s,p) => s + (p.orders||0), 0);
     const totalAvgChk = totalOrders ? Math.round(totalRev/totalOrders) : 0;
 
-    document.getElementById('sum-revenue').textContent = fmtMoney(totalRev);
-    document.getElementById('sum-date').textContent    = data.date;
+    document.getElementById('sum-revenue').textContent = period && !points.length ? '—' : fmtMoney(totalRev);
+    document.getElementById('sum-date').textContent    = period ? `${period.from} — ${period.to}` : data.date;
     const yesterdaySameHour = selectedStores.size === 0
       ? (data.summary.yesterday_same_hour_revenue || 0)
       : (data.yesterday_same_hour_points || [])
@@ -786,8 +809,8 @@
     document.getElementById('sum-yesterday-hour').textContent = comparisonHour
       ? `Вчера к ${comparisonHour}:59: ${fmtMoneyShort(yesterdaySameHour)}`
       : 'Вчера: —';
-    document.getElementById('sum-orders').textContent  = totalOrders.toLocaleString('ru-RU');
-    document.getElementById('sum-avg').textContent     = 'Средний чек: ' + fmtMoney(totalAvgChk);
+    document.getElementById('sum-orders').textContent  = period && !points.length ? '—' : totalOrders.toLocaleString('ru-RU');
+    document.getElementById('sum-avg').textContent     = 'Средний чек: ' + (period && !totalOrders ? '—' : fmtMoney(totalAvgChk));
     const yesterdayOrders = selectedStores.size === 0
       ? (data.summary.yesterday_same_hour_orders || 0)
       : (data.yesterday_same_hour_points || [])
@@ -872,10 +895,11 @@
     renderTopList('food-list', data.top_food);
     renderTopList('drinks-list', data.top_drinks);
 
-    weeklyData = data.weekly || [];
-    todayStr = data.date;
+    weeklyData = period ? periodChart(data.days, period) : data.weekly || [];
+    todayStr = period ? localDay() : data.date;
     const chartMonth = new Date(`${data.date}T12:00:00`).toLocaleDateString('ru-RU', {month:'long',year:'numeric'});
-    document.getElementById('revenue-chart-title').textContent = `Продажи по датам · ${chartMonth}`;
+    document.getElementById('revenue-chart-title').textContent = period
+      ? `Продажи за период · ${period.from} — ${period.to}` : `Продажи по датам · ${chartMonth}`;
     drawChart();
   }
 
@@ -889,15 +913,131 @@
   const dayInput = document.getElementById('day-filter');
   const todayButton = document.getElementById('day-today');
   const dayStatus = document.getElementById('day-status');
+  const periodMode = document.getElementById('period-mode');
+  const periodCustom = document.getElementById('period-custom');
+  const periodFrom = document.getElementById('period-from');
+  const periodTo = document.getElementById('period-to');
   const archiveBase = 'https://raw.githubusercontent.com/s4ir1111-cloud/coffee-dashboard/main/analytics/history/daily/';
 
   function localDay(){
     return new Intl.DateTimeFormat('sv-SE', {timeZone:'Asia/Yekaterinburg'}).format(new Date());
   }
 
+  const dayMs = 86400000;
+  const isoDay = timestamp => new Date(timestamp).toISOString().slice(0,10);
+  const validDay = day => /^\d{4}-\d{2}-\d{2}$/.test(day) &&
+    Number.isFinite(Date.parse(day)) && isoDay(Date.parse(day)) === day;
+
+  function periodBounds(mode, anchor, today, from, to){
+    if(mode === 'custom') return {from,to};
+    if(!validDay(anchor) || anchor > today) return {from:'',to:''};
+    const timestamp = Date.parse(anchor);
+    const date = new Date(timestamp);
+    const year = date.getUTCFullYear(), month = date.getUTCMonth();
+    let start, end;
+    if(mode === 'week'){
+      start = timestamp - ((date.getUTCDay()+6)%7)*dayMs;
+      end = start+6*dayMs;
+    }else if(mode === 'month'){
+      start = Date.UTC(year,month,1);
+      end = Date.UTC(year,month+1,0);
+    }else{
+      start = Date.UTC(year,0,1);
+      end = Date.UTC(year,11,31);
+    }
+    return {from:isoDay(start),to:[isoDay(end),today].sort()[0]};
+  }
+
+  function aggregatePeriod(days, period){
+    const totals = new Map();
+    for(const day of days) for(const point of day.points){
+      const total = totals.get(point.name) || {name:point.name,revenue:0,orders:0};
+      total.revenue += point.revenue;
+      total.orders += point.orders;
+      totals.set(point.name,total);
+    }
+    const points = [...totals.values()].sort((a,b)=>b.revenue-a.revenue);
+    for(const point of points) point.avg_check = point.orders ? Math.round(point.revenue/point.orders) : 0;
+    return {archived:true,date:period.to,summary:{},points,period,days};
+  }
+
+  function periodChart(days, period){
+    const bins = new Map();
+    const monthly = Date.parse(period.to)-Date.parse(period.from) >= 31*dayMs;
+    for(const day of days){
+      const date = monthly ? day.date.slice(0,7) + '-01' : day.date;
+      const revenue = day.points.reduce((sum,p)=>sum+(!selectedStores.size || selectedStores.has(p.name) ? p.revenue : 0),0);
+      const bin = bins.get(date) || {date,revenue:0,date_label:monthly ? date.slice(5,7)+'.'+date.slice(2,4) : undefined};
+      bin.revenue += revenue;
+      bins.set(date,bin);
+    }
+    return [...bins.values()];
+  }
+
+  async function selectPeriod(){
+    const today = localDay();
+    const mode = periodMode.value;
+    periodCustom.hidden = mode !== 'custom';
+    dayInput.hidden = mode === 'custom';
+    dayInput.setAttribute('aria-label', mode === 'day' ? 'День продаж' : 'Дата внутри периода');
+    if(mode === 'day') return selectDay();
+    const period = periodBounds(mode,dayInput.value,today,periodFrom.value,periodTo.value);
+    const request = ++archiveRequest;
+    archiveDay = 'period';
+    todayButton.hidden = false;
+    dayStatus.hidden = false;
+    document.body.classList.add('day-unavailable');
+    if(!validDay(period.from) || !validDay(period.to) || period.from > period.to || period.to > today){
+      dayStatus.textContent = 'Укажите начало и конец периода. Конец не может быть раньше начала или позже сегодня.';
+      return;
+    }
+    dayStatus.textContent = 'Загрузка продаж за период…';
+    try {
+      const result = await fetch(archiveBase+'../index.json',{cache:'no-store'});
+      if(!result.ok) throw new Error('Индекс недоступен');
+      const index = await result.json();
+      const dates = [...new Set(index.entries.map(x=>x.date))]
+        .filter(d=>validDay(d) && d>=period.from && d<=period.to).sort();
+      if(request !== archiveRequest) return;
+      if(liveData?.date === today && today>=period.from && today<=period.to &&
+         !isEmptySalesSnapshot(liveData) && !dates.includes(today)) dates.push(today);
+      const days = [];
+      let failed = 0;
+      for(let i=0;i<dates.length;i+=8){
+        const batch = await Promise.allSettled(dates.slice(i,i+8).map(async day=>{
+          if(day === today && liveData?.date === day && !isEmptySalesSnapshot(liveData)) return liveData;
+          const response = await fetch(archiveBase+day+'.json',{cache:'no-store'});
+          if(!response.ok) throw new Error('Снимок недоступен');
+          const data = await response.json();
+          if(data.date !== day || !data.points?.length || !data.points.every(p =>
+              p.name && Number.isFinite(p.revenue) && Number.isFinite(p.orders))) throw new Error('Неполный снимок');
+          return data;
+        }));
+        if(request !== archiveRequest) return;
+        for(const entry of batch) if(entry.status === 'fulfilled') days.push(entry.value); else failed++;
+      }
+      if(!days.length){
+        dayStatus.textContent = failed ? 'Не удалось загрузить снимки за этот период.' : 'За этот период нет сохранённых снимков.';
+        return;
+      }
+      renderData(aggregatePeriod(days,period));
+      document.body.classList.remove('day-unavailable');
+      drawChart();
+      const expected = (Date.parse(period.to)-Date.parse(period.from))/dayMs+1;
+      dayStatus.textContent = `Доступно дней: ${days.length} из ${expected}. Итоги по сохранённым снимкам, не по закрытым дням iiko.`+
+        (days.length<expected ? ' Дни без данных не включены.' : '');
+    } catch(error) {
+      if(request === archiveRequest) dayStatus.textContent = 'Не удалось загрузить архив за период.';
+    }
+  }
+
   function selectToday(){
     ++archiveRequest;
     archiveDay = '';
+    periodMode.value = 'day';
+    periodCustom.hidden = true;
+    dayInput.hidden = false;
+    dayInput.setAttribute('aria-label','День продаж');
     dayInput.max = dayInput.value = localDay();
     todayButton.hidden = true;
     dayStatus.hidden = true;
@@ -937,6 +1077,7 @@
         top_food:snapshot.top_food_mtd, top_drinks:snapshot.top_drinks_mtd
       });
       document.body.classList.remove('day-unavailable');
+      drawChart();
       const at = new Date(snapshot.source?.generated_at || snapshot.captured_at);
       const time = Number.isFinite(at.getTime()) ? ' · выгрузка ' + at.toLocaleString('ru-RU', {
         timeZone:'Asia/Yekaterinburg', hour:'2-digit', minute:'2-digit'
@@ -1025,7 +1166,11 @@
 
   // Показываем последний подтверждённый снимок сразу, пока сеть проверяет новый.
   dayInput.max = dayInput.value = localDay();
-  dayInput.addEventListener('change', selectDay);
+  periodFrom.max = periodTo.max = localDay();
+  periodFrom.value = periodTo.value = localDay();
+  dayInput.addEventListener('change', selectPeriod);
+  periodMode.addEventListener('change', selectPeriod);
+  document.getElementById('period-apply').addEventListener('click', selectPeriod);
   todayButton.addEventListener('click', selectToday);
   renderCachedData();
   loadData();
@@ -1060,7 +1205,7 @@
     const n=weeklyData.length;
     const values=weeklyData.map(d=>d.revenue);
     const max=Math.max(...values,1);
-    const barGap=6, barW=(chartW-barGap*(n-1))/n;
+    const barGap=Math.min(6,chartW/(2*n)), barW=(chartW-barGap*(n-1))/n;
 
     ctx.strokeStyle='#26324a'; ctx.lineWidth=1;
     for(let i=0;i<=4;i++){
@@ -1075,7 +1220,7 @@
       const isToday=d.date===todayStr;
 
       ctx.fillStyle=isToday?'#bedf3d':'#4a5b7a';
-      const r=4;
+      const r=Math.max(0,Math.min(4,barW/2,barH/2));
       ctx.beginPath();
       ctx.moveTo(x+r,y); ctx.lineTo(x+barW-r,y);
       ctx.quadraticCurveTo(x+barW,y,x+barW,y+r);
