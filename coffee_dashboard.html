@@ -208,6 +208,10 @@
     box-shadow:0 8px 30px rgba(0,0,0,.55);font-size:12px;text-align:center;
   }
 
+  #day-filter{color-scheme:dark;max-width:100%;padding:7px;border-radius:8px;
+    border:1px solid var(--border);background:var(--card2);color:var(--text);font:inherit;}
+  #day-status{color:var(--muted);font-size:13px;}
+  body.day-unavailable :is(.summary,.section-title,.tables-row,.bottom-row){display:none;}
   @media (max-width:700px){
     html,body{height:auto;min-height:100%;width:100%;overflow-x:hidden;overflow-y:auto;}
     body{padding:calc(10px + env(safe-area-inset-top)) 10px calc(14px + env(safe-area-inset-bottom));gap:10px;}
@@ -215,7 +219,8 @@
     .logo-svg{height:34px;max-width:190px;}
     .logo-sub{font-size:8px;letter-spacing:1.2px;}
     header .clock{font-size:23px;letter-spacing:1px;}
-    #filter-wrap{grid-column:1 / -1;justify-content:stretch!important;gap:8px!important;}
+    #filter-wrap{grid-column:1 / -1;justify-content:stretch!important;gap:8px!important;flex-wrap:wrap;}
+    #day-filter{font-size:16px;}
     #filter-btn,#plans-upload-wrap{flex:1 1 0;}
     #filter-btn,.plans-upload-btn{width:100%;padding:10px 8px!important;font-size:13px!important;}
     #filter-panel{position:fixed!important;top:120px!important;left:10px!important;right:10px!important;width:auto!important;transform:none!important;max-height:70vh;overflow:auto;}
@@ -266,6 +271,8 @@
     <div class="logo-sub">Продажи кофеен · онлайн-дашборд</div>
   </div>
   <div id="filter-wrap" style="position:relative;display:flex;align-items:center;gap:4px;">
+    <input id="day-filter" type="date" aria-label="День продаж">
+    <button id="day-today" class="plans-upload-btn" type="button" hidden>Сегодня</button>
     <button id="filter-btn" onclick="toggleFilterPanel()" style="
       padding:7px 16px;border-radius:8px;border:1px solid var(--border);
       background:var(--card2);color:var(--accent);
@@ -297,6 +304,7 @@
 </header>
 
 <div id="plans-toast" class="plans-toast"></div>
+<div id="day-status" role="status" hidden></div>
 
 <section class="summary">
   <div class="card">
@@ -306,13 +314,13 @@
     <div class="sub" id="sum-yesterday-hour">Вчера: —</div>
   </div>
   <div class="card">
-    <div class="label">Заказов сегодня</div>
+    <div class="label">Заказов за день</div>
     <div class="value" id="sum-orders">—</div>
     <div class="sub" id="sum-avg">—</div>
     <div class="sub" id="sum-yesterday-orders">Вчера: —</div>
   </div>
   <div class="card">
-    <div class="label">Скидки сегодня</div>
+    <div class="label">Скидки за день</div>
     <div class="value" id="sum-discount">—</div>
     <div class="sub">% от полной суммы</div>
   </div>
@@ -744,7 +752,7 @@
   // ── РЕНДЕР ──
   function renderData(data){
     const importedPlans = getImportedPlans();
-    if(importedPlans) applyImportedPlans(data, importedPlans);
+    if(importedPlans && !data.archived) applyImportedPlans(data, importedPlans);
     rawData = data;
     updatePlansUploadState(importedPlans);
     buildFilterPanel();
@@ -773,7 +781,8 @@
       : (data.yesterday_same_hour_points || [])
           .filter(p => selectedStores.has(p.name))
           .reduce((s,p) => s + (p.revenue||0), 0);
-    const comparisonHour = data.summary.comparison_hour;
+    const comparisonHour = data.archived && selectedStores.size && !data.yesterday_same_hour_points?.length
+      ? null : data.summary.comparison_hour;
     document.getElementById('sum-yesterday-hour').textContent = comparisonHour
       ? `Вчера к ${comparisonHour}:59: ${fmtMoneyShort(yesterdaySameHour)}`
       : 'Вчера: —';
@@ -874,6 +883,69 @@
   const DASHBOARD_CACHE_KEY = 'garden-dashboard-last-valid-v1';
   const GITHUB_API_REFRESH_MS = 3 * 60 * 1000;
   let lastGithubApiCheckAt = 0;
+  let liveData = null;
+  let archiveDay = '';
+  let archiveRequest = 0;
+  const dayInput = document.getElementById('day-filter');
+  const todayButton = document.getElementById('day-today');
+  const dayStatus = document.getElementById('day-status');
+  const archiveBase = 'https://raw.githubusercontent.com/s4ir1111-cloud/coffee-dashboard/main/analytics/history/daily/';
+
+  function localDay(){
+    return new Intl.DateTimeFormat('sv-SE', {timeZone:'Asia/Yekaterinburg'}).format(new Date());
+  }
+
+  function selectToday(){
+    ++archiveRequest;
+    archiveDay = '';
+    dayInput.max = dayInput.value = localDay();
+    todayButton.hidden = true;
+    dayStatus.hidden = true;
+    document.body.classList.toggle('day-unavailable', !liveData);
+    if(liveData) renderData(liveData);
+    else {
+      dayStatus.hidden = false;
+      dayStatus.textContent = 'Загрузка текущих продаж…';
+    }
+    loadData();
+  }
+
+  async function selectDay(){
+    const day = dayInput.value;
+    if(!day || day === localDay()) return selectToday();
+    if(!/^\d{4}-\d{2}-\d{2}$/.test(day) || day > localDay()) return selectToday();
+    archiveDay = day;
+    const request = ++archiveRequest;
+    todayButton.hidden = false;
+    dayStatus.hidden = false;
+    dayStatus.textContent = `Загрузка архива за ${day}…`;
+    document.body.classList.add('day-unavailable');
+    try {
+      const response = await fetch(archiveBase + day + '.json', {cache:'no-store'});
+      if(request !== archiveRequest) return;
+      if(response.status === 404){
+        dayStatus.textContent = `За ${day} нет сохранённого снимка продаж.`;
+        return;
+      }
+      if(!response.ok) throw new Error('HTTP ' + response.status);
+      const snapshot = await response.json();
+      if(request !== archiveRequest) return;
+      if(snapshot.date !== day || !Array.isArray(snapshot.points) || !snapshot.summary ||
+         !snapshot.plan?.summary || !Array.isArray(snapshot.plan.points)) throw new Error('Неполный снимок');
+      renderData({
+        ...snapshot, archived:true, weekly:snapshot.daily_sales_mtd,
+        top_food:snapshot.top_food_mtd, top_drinks:snapshot.top_drinks_mtd
+      });
+      document.body.classList.remove('day-unavailable');
+      const at = new Date(snapshot.source?.generated_at || snapshot.captured_at);
+      const time = Number.isFinite(at.getTime()) ? ' · выгрузка ' + at.toLocaleString('ru-RU', {
+        timeZone:'Asia/Yekaterinburg', hour:'2-digit', minute:'2-digit'
+      }) + ' (Екб)' : '';
+      dayStatus.textContent = `Архив за ${day}${time}. Показатели на момент выгрузки.`;
+    } catch(error) {
+      if(request === archiveRequest) dayStatus.textContent = `Не удалось загрузить архив за ${day}. Выберите дату повторно.`;
+    }
+  }
 
   function isEmptySalesSnapshot(data){
     return !data || (!(data.points || []).length && Number(data.summary?.revenue || 0) === 0);
@@ -890,18 +962,28 @@
       throw new Error('Получен пустой снимок продаж после начала рабочего дня');
     }
     const incomingTime = Date.parse(data?.generated_at || '') || 0;
-    const displayedTime = Date.parse(rawData?.generated_at || '') || 0;
+    const displayedTime = Date.parse(liveData?.generated_at || '') || 0;
     if(displayedTime && incomingTime && incomingTime < displayedTime) return;
     if(!isEmptySalesSnapshot(data)){
       try{ localStorage.setItem(DASHBOARD_CACHE_KEY, JSON.stringify(data)); }catch(error){}
     }
-    renderData(data);
+    liveData = data;
+    dayInput.max = localDay();
+    if(!archiveDay){
+      dayInput.value = dayInput.max;
+      dayStatus.hidden = true;
+      document.body.classList.remove('day-unavailable');
+      renderData(data);
+    }
   }
 
   function renderCachedData(){
     try{
       const cached = JSON.parse(localStorage.getItem(DASHBOARD_CACHE_KEY) || 'null');
-      if(cached && !isEmptySalesSnapshot(cached)) renderData(cached);
+      if(cached && !isEmptySalesSnapshot(cached)){
+        liveData = cached;
+        if(!archiveDay) renderData(cached);
+      }
     }catch(error){}
   }
 
@@ -942,6 +1024,9 @@
   }
 
   // Показываем последний подтверждённый снимок сразу, пока сеть проверяет новый.
+  dayInput.max = dayInput.value = localDay();
+  dayInput.addEventListener('change', selectDay);
+  todayButton.addEventListener('click', selectToday);
   renderCachedData();
   loadData();
   // Обновляем данные чаще и сразу после возвращения на вкладку. Так страница,
