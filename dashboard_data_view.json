@@ -1,18 +1,32 @@
 {
   "date": "2026-12-10",
-  "generated_at": "2026-12-10T05:54:35+05:00",
+  "generated_at": "2026-12-10T07:22:13+05:00",
   "summary": {
-    "revenue": 0,
-    "orders": 0,
-    "avg_check": 0,
+    "revenue": 251,
+    "orders": 1,
+    "avg_check": 251,
     "yesterday_same_hour_revenue": 0,
     "yesterday_same_hour_orders": 0,
-    "comparison_hour": "04",
-    "discount_pct": null
+    "comparison_hour": "06",
+    "discount_pct": 6.2
   },
-  "points": [],
+  "points": [
+    {
+      "name": "Осипенко",
+      "revenue": 251,
+      "orders": 1,
+      "avg_check": 251,
+      "yesterday_same_hour_revenue": 0,
+      "yesterday_same_hour_orders": 0
+    }
+  ],
   "yesterday_same_hour_points": [],
-  "hourly": [],
+  "hourly": [
+    {
+      "hour": "07",
+      "revenue": 251
+    }
+  ],
   "weekly": [
     {
       "date": "2026-12-01",
@@ -82,7 +96,7 @@
       "day_name": "Чт",
       "day_label": "10",
       "date_label": "10.12",
-      "revenue": 0
+      "revenue": 251
     }
   ],
   "top_items": [
@@ -201,8 +215,8 @@
   ],
   "plan": {
     "summary": {
-      "mtd_revenue": 17700506,
-      "mtd_orders": 27914,
+      "mtd_revenue": 17700757,
+      "mtd_orders": 27915,
       "mtd_avg_check": 634,
       "plan_month": 85800000,
       "expected_to_date": 27677419,
@@ -466,13 +480,13 @@
       },
       {
         "name": "Осипенко",
-        "mtd_revenue": 231526,
-        "mtd_orders": 532,
+        "mtd_revenue": 231777,
+        "mtd_orders": 533,
         "mtd_avg_check": 435,
         "plan_month": 900000,
         "expected_to_date": 290323,
-        "pct_of_plan": 25.7,
-        "pct_vs_expected": 79.7,
+        "pct_of_plan": 25.8,
+        "pct_vs_expected": 79.8,
         "avg_check_plan": 426,
         "pct_avg_check": 102.1
       }

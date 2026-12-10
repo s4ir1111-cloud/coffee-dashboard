@@ -1,9 +1,18 @@
 {
   "date": "2026-12-10",
-  "generated_at": "2026-12-10T05:54:35+05:00",
+  "generated_at": "2026-12-10T07:22:13+05:00",
   "month_start": "2026-12-01",
   "sales_raw": {
-    "data": [],
+    "data": [
+      {
+        "Department": "Осипенко",
+        "DishDiscountSumInt": 251,
+        "DishSumInt": 1755,
+        "HourOpen": "07",
+        "OrderType": "С собой",
+        "UniqOrderId.OrdersCount": 1
+      }
+    ],
     "summary": []
   },
   "sales_yesterday_raw": {
@@ -4097,9 +4106,9 @@
       },
       {
         "Department": "Осипенко",
-        "DishDiscountSumInt": 231526,
-        "DishSumInt": 276054,
-        "UniqOrderId.OrdersCount": 532
+        "DishDiscountSumInt": 231777,
+        "DishSumInt": 277809,
+        "UniqOrderId.OrdersCount": 533
       },
       {
         "Department": "Панорама",
@@ -7689,10 +7698,10 @@
         "DishSumInt": 712
       },
       {
-        "DishAmountInt": 324,
+        "DishAmountInt": 326,
         "DishGroup": "Десерты Терминал",
         "DishName": "Галета с вишней",
-        "DishSumInt": 116316
+        "DishSumInt": 117034
       },
       {
         "DishAmountInt": 13,
@@ -9117,10 +9126,10 @@
         "DishSumInt": 539
       },
       {
-        "DishAmountInt": 278,
+        "DishAmountInt": 279,
         "DishGroup": "Десерты Терминал",
         "DishName": "Пряник имбирный набор",
-        "DishSumInt": 80342
+        "DishSumInt": 80631
       },
       {
         "DishAmountInt": 35,
@@ -9915,10 +9924,10 @@
         "DishSumInt": 2255
       },
       {
-        "DishAmountInt": 390,
+        "DishAmountInt": 391,
         "DishGroup": "Десерты Терминал",
         "DishName": "Торт Зимняя Вишня",
-        "DishSumInt": 150210
+        "DishSumInt": 150589
       },
       {
         "DishAmountInt": 24,
@@ -9969,10 +9978,10 @@
         "DishSumInt": 5866
       },
       {
-        "DishAmountInt": 226,
+        "DishAmountInt": 227,
         "DishGroup": "Десерты Терминал",
         "DishName": "Улитка шоколад-фундук ",
-        "DishSumInt": 83394
+        "DishSumInt": 83763
       },
       {
         "DishAmountInt": 5,
@@ -10593,12 +10602,24 @@
         "DishDiscountSumInt": 1864474,
         "DishSumInt": 2183905,
         "OpenDate.Typed": "2026-12-09"
+      },
+      {
+        "DishDiscountSumInt": 251,
+        "DishSumInt": 1755,
+        "OpenDate.Typed": "2026-12-10"
       }
     ],
     "summary": []
   },
   "discounts_raw": {
-    "data": [],
+    "data": [
+      {
+        "discount_type": "Скидка сотрудника iikoCard",
+        "gross_sum": 1755,
+        "net_sum": 251,
+        "discount_sum": 108
+      }
+    ],
     "summary": []
   }
 }
