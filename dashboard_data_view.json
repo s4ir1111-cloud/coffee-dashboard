@@ -1,18 +1,40 @@
 {
   "date": "2026-12-11",
-  "generated_at": "2026-12-11T05:50:29+05:00",
+  "generated_at": "2026-12-11T07:32:49+05:00",
   "summary": {
     "revenue": 0,
-    "orders": 0,
+    "orders": 2,
     "avg_check": 0,
     "yesterday_same_hour_revenue": 0,
     "yesterday_same_hour_orders": 0,
-    "comparison_hour": "04",
+    "comparison_hour": "06",
     "discount_pct": null
   },
-  "points": [],
+  "points": [
+    {
+      "name": "Океан",
+      "revenue": 0,
+      "orders": 1,
+      "avg_check": 0,
+      "yesterday_same_hour_revenue": 0,
+      "yesterday_same_hour_orders": 0
+    },
+    {
+      "name": "Паруса",
+      "revenue": 0,
+      "orders": 1,
+      "avg_check": 0,
+      "yesterday_same_hour_revenue": 0,
+      "yesterday_same_hour_orders": 0
+    }
+  ],
   "yesterday_same_hour_points": [],
-  "hourly": [],
+  "hourly": [
+    {
+      "hour": "07",
+      "revenue": 0
+    }
+  ],
   "weekly": [
     {
       "date": "2026-12-01",
@@ -82,7 +104,7 @@
       "day_name": "Чт",
       "day_label": "10",
       "date_label": "10.12",
-      "revenue": 1891776
+      "revenue": 1908259
     },
     {
       "date": "2026-12-11",
@@ -96,32 +118,32 @@
     {
       "name": "Капучино 350 мл",
       "group": "Кофе Терминал",
-      "qty": 7207,
-      "revenue": 2150489
+      "qty": 7213,
+      "revenue": 2152283
     },
     {
       "name": "Шакшука",
       "group": "Завтраки",
-      "qty": 1811,
-      "revenue": 939909
+      "qty": 1812,
+      "revenue": 940428
     },
     {
       "name": "Капучино 250 мл",
       "group": "Кофе Терминал",
-      "qty": 2748,
-      "revenue": 656224
+      "qty": 2749,
+      "revenue": 656473
     },
     {
       "name": "Латте 350 мл",
       "group": "Кофе Терминал",
-      "qty": 2159,
-      "revenue": 644761
+      "qty": 2160,
+      "revenue": 645060
     },
     {
       "name": "Комбо завтрак Бариста",
       "group": "Завтраки",
-      "qty": 1153,
-      "revenue": 610557
+      "qty": 1154,
+      "revenue": 611086
     },
     {
       "name": "Скрембл с форелью",
@@ -146,14 +168,14 @@
     {
       "name": "Шакшука",
       "group": "Завтраки",
-      "qty": 1811,
-      "revenue": 939909
+      "qty": 1812,
+      "revenue": 940428
     },
     {
       "name": "Комбо завтрак Бариста",
       "group": "Завтраки",
-      "qty": 1153,
-      "revenue": 610557
+      "qty": 1154,
+      "revenue": 611086
     },
     {
       "name": "Скрембл с форелью",
@@ -178,20 +200,20 @@
     {
       "name": "Капучино 350 мл",
       "group": "Кофе Терминал",
-      "qty": 7207,
-      "revenue": 2150489
+      "qty": 7213,
+      "revenue": 2152283
     },
     {
       "name": "Капучино 250 мл",
       "group": "Кофе Терминал",
-      "qty": 2748,
-      "revenue": 656224
+      "qty": 2749,
+      "revenue": 656473
     },
     {
       "name": "Латте 350 мл",
       "group": "Кофе Терминал",
-      "qty": 2159,
-      "revenue": 644761
+      "qty": 2160,
+      "revenue": 645060
     },
     {
       "name": "Флэт Уайт 350мл",
@@ -202,18 +224,18 @@
     {
       "name": "Раф Солёная карамель 350мл",
       "group": "Рафы 350",
-      "qty": 1027,
-      "revenue": 347103
+      "qty": 1029,
+      "revenue": 347781
     }
   ],
   "plan": {
     "summary": {
-      "mtd_revenue": 19592282,
-      "mtd_orders": 31032,
+      "mtd_revenue": 19608765,
+      "mtd_orders": 31068,
       "mtd_avg_check": 631,
       "plan_month": 85800000,
       "expected_to_date": 30445161,
-      "pct_of_plan": 22.8,
+      "pct_of_plan": 22.9,
       "pct_vs_expected": 64.4,
       "day_of_month": 11,
       "days_in_month": 31
@@ -222,14 +244,14 @@
       {
         "name": "Океан",
         "mtd_revenue": 1675901,
-        "mtd_orders": 2658,
-        "mtd_avg_check": 631,
+        "mtd_orders": 2659,
+        "mtd_avg_check": 630,
         "plan_month": 8000000,
         "expected_to_date": 2838710,
         "pct_of_plan": 20.9,
         "pct_vs_expected": 59.0,
         "avg_check_plan": 585,
-        "pct_avg_check": 107.9
+        "pct_avg_check": 107.7
       },
       {
         "name": "Свердлова",
@@ -342,7 +364,7 @@
       {
         "name": "Паруса",
         "mtd_revenue": 989270,
-        "mtd_orders": 1535,
+        "mtd_orders": 1536,
         "mtd_avg_check": 644,
         "plan_month": 4850000,
         "expected_to_date": 1720968,
@@ -388,6 +410,18 @@
         "pct_avg_check": 91.7
       },
       {
+        "name": "Софилэнд",
+        "mtd_revenue": 667092,
+        "mtd_orders": 1092,
+        "mtd_avg_check": 611,
+        "plan_month": 2300000,
+        "expected_to_date": 816129,
+        "pct_of_plan": 29.0,
+        "pct_vs_expected": 81.7,
+        "avg_check_plan": 546,
+        "pct_avg_check": 111.9
+      },
+      {
         "name": "Европа",
         "mtd_revenue": 663026,
         "mtd_orders": 1002,
@@ -398,18 +432,6 @@
         "pct_vs_expected": 58.4,
         "avg_check_plan": 617,
         "pct_avg_check": 107.3
-      },
-      {
-        "name": "Софилэнд",
-        "mtd_revenue": 650609,
-        "mtd_orders": 1058,
-        "mtd_avg_check": 615,
-        "plan_month": 2300000,
-        "expected_to_date": 816129,
-        "pct_of_plan": 28.3,
-        "pct_vs_expected": 79.7,
-        "avg_check_plan": 546,
-        "pct_avg_check": 112.6
       },
       {
         "name": "Гагарина",
