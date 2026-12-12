@@ -1,30 +1,30 @@
 {
   "schema_version": 1,
   "date": "2026-12-12",
-  "captured_at": "2026-12-12T17:11:56.068244+00:00",
+  "captured_at": "2026-12-12T18:18:03.642839+00:00",
   "source": {
     "file": "dashboard_data_view.json",
-    "generated_at": "2026-12-12T22:11:55+05:00",
-    "sha256": "dd508c77842f34d4c81ee5f2cbc23b7994015348d5b85b8bf7009fdaa3889451",
+    "generated_at": "2026-12-12T23:18:02+05:00",
+    "sha256": "f03f307c2563dded0f8a49083492e72e043139c6bd785fa9485372982db45608",
     "age_hours": 0
   },
   "summary": {
-    "revenue": 2287714,
-    "orders": 3229,
-    "avg_check": 708,
-    "yesterday_same_hour_revenue": 2082691,
-    "yesterday_same_hour_orders": 3332,
-    "comparison_hour": "21",
+    "revenue": 2302869,
+    "orders": 3250,
+    "avg_check": 709,
+    "yesterday_same_hour_revenue": 2095861,
+    "yesterday_same_hour_orders": 3357,
+    "comparison_hour": "22",
     "discount_pct": 5.0
   },
   "points": [
     {
       "name": "Океан",
-      "revenue": 219621,
-      "orders": 310,
-      "avg_check": 708,
-      "yesterday_same_hour_revenue": 170777,
-      "yesterday_same_hour_orders": 274
+      "revenue": 234336,
+      "orders": 328,
+      "avg_check": 714,
+      "yesterday_same_hour_revenue": 183612,
+      "yesterday_same_hour_orders": 297
     },
     {
       "name": "Калинка",
@@ -36,9 +36,9 @@
     },
     {
       "name": "Прео",
-      "revenue": 164181,
-      "orders": 224,
-      "avg_check": 733,
+      "revenue": 164621,
+      "orders": 227,
+      "avg_check": 725,
       "yesterday_same_hour_revenue": 148309,
       "yesterday_same_hour_orders": 215
     },
@@ -56,7 +56,7 @@
       "orders": 199,
       "avg_check": 689,
       "yesterday_same_hour_revenue": 138512,
-      "yesterday_same_hour_orders": 197
+      "yesterday_same_hour_orders": 198
     },
     {
       "name": "Новин",
@@ -87,8 +87,8 @@
       "revenue": 112509,
       "orders": 171,
       "avg_check": 658,
-      "yesterday_same_hour_revenue": 109043,
-      "yesterday_same_hour_orders": 181
+      "yesterday_same_hour_revenue": 109378,
+      "yesterday_same_hour_orders": 182
     },
     {
       "name": "Паруса",
@@ -262,7 +262,7 @@
       "day_name": "Сб",
       "day_label": "12",
       "date_label": "12.12",
-      "revenue": 2287714
+      "revenue": 2302869
     }
   ],
   "top_food_mtd": [
@@ -301,20 +301,20 @@
     {
       "name": "Капучино 350 мл",
       "group": "Кофе Терминал",
-      "qty": 8718,
-      "revenue": 2601358
+      "qty": 8723,
+      "revenue": 2602853
     },
     {
       "name": "Капучино 250 мл",
       "group": "Кофе Терминал",
-      "qty": 3340,
-      "revenue": 796389
+      "qty": 3343,
+      "revenue": 797136
     },
     {
       "name": "Латте 350 мл",
       "group": "Кофе Терминал",
-      "qty": 2632,
-      "revenue": 785998
+      "qty": 2633,
+      "revenue": 786297
     },
     {
       "name": "Флэт Уайт 350мл",
@@ -325,34 +325,34 @@
     {
       "name": "Раф Солёная карамель 350мл",
       "group": "Рафы 350",
-      "qty": 1229,
-      "revenue": 415491
+      "qty": 1231,
+      "revenue": 416169
     }
   ],
   "plan": {
     "summary": {
-      "mtd_revenue": 23992340,
-      "mtd_orders": 37652,
+      "mtd_revenue": 24007495,
+      "mtd_orders": 37673,
       "mtd_avg_check": 637,
       "plan_month": 85800000,
       "expected_to_date": 33212903,
       "pct_of_plan": 28.0,
-      "pct_vs_expected": 72.2,
+      "pct_vs_expected": 72.3,
       "day_of_month": 12,
       "days_in_month": 31
     },
     "points": [
       {
         "name": "Океан",
-        "mtd_revenue": 2079134,
-        "mtd_orders": 3265,
-        "mtd_avg_check": 637,
+        "mtd_revenue": 2093849,
+        "mtd_orders": 3283,
+        "mtd_avg_check": 638,
         "plan_month": 8000000,
         "expected_to_date": 3096774,
-        "pct_of_plan": 26.0,
-        "pct_vs_expected": 67.1,
+        "pct_of_plan": 26.2,
+        "pct_vs_expected": 67.6,
         "avg_check_plan": 585,
-        "pct_avg_check": 108.9
+        "pct_avg_check": 109.1
       },
       {
         "name": "Свердлова",
@@ -368,15 +368,15 @@
       },
       {
         "name": "Прео",
-        "mtd_revenue": 1720274,
-        "mtd_orders": 2519,
-        "mtd_avg_check": 683,
+        "mtd_revenue": 1720714,
+        "mtd_orders": 2522,
+        "mtd_avg_check": 682,
         "plan_month": 6650000,
         "expected_to_date": 2574194,
         "pct_of_plan": 25.9,
         "pct_vs_expected": 66.8,
         "avg_check_plan": 675,
-        "pct_avg_check": 101.2
+        "pct_avg_check": 101.0
       },
       {
         "name": "Калинка",
