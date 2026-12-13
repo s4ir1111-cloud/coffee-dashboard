@@ -1,9 +1,26 @@
 {
   "date": "2026-12-13",
-  "generated_at": "2026-12-13T05:59:21+05:00",
+  "generated_at": "2026-12-13T07:40:48+05:00",
   "month_start": "2026-12-01",
   "sales_raw": {
-    "data": [],
+    "data": [
+      {
+        "Department": "Преображенский",
+        "DishDiscountSumInt": 259,
+        "DishSumInt": 299,
+        "HourOpen": "07",
+        "OrderType": "С собой",
+        "UniqOrderId.OrdersCount": 1
+      },
+      {
+        "Department": "Советская",
+        "DishDiscountSumInt": 259,
+        "DishSumInt": 299,
+        "HourOpen": "07",
+        "OrderType": "С собой",
+        "UniqOrderId.OrdersCount": 1
+      }
+    ],
     "summary": []
   },
   "sales_yesterday_raw": {
@@ -4131,9 +4148,9 @@
       },
       {
         "Department": "Преображенский",
-        "DishDiscountSumInt": 1720714,
-        "DishSumInt": 1907608,
-        "UniqOrderId.OrdersCount": 2522
+        "DishDiscountSumInt": 1720973,
+        "DishSumInt": 1907907,
+        "UniqOrderId.OrdersCount": 2523
       },
       {
         "Department": "Свердлова",
@@ -4143,9 +4160,9 @@
       },
       {
         "Department": "Советская",
-        "DishDiscountSumInt": 1270114,
-        "DishSumInt": 1433544,
-        "UniqOrderId.OrdersCount": 2081
+        "DishDiscountSumInt": 1270373,
+        "DishSumInt": 1433843,
+        "UniqOrderId.OrdersCount": 2082
       },
       {
         "Department": "Софилэнд",
@@ -4261,7 +4278,7 @@
         "DishSumInt": 0
       },
       {
-        "DishAmountInt": 7623,
+        "DishAmountInt": 7625,
         "DishGroup": "Молоко Капучино 350мл*",
         "DishName": "- *Молоко Капучино Б",
         "DishSumInt": 0
@@ -6001,7 +6018,7 @@
         "DishSumInt": 0
       },
       {
-        "DishAmountInt": 1121,
+        "DishAmountInt": 1122,
         "DishGroup": "Сиропы",
         "DishName": "- Сахарный сироп 20 мл",
         "DishSumInt": 0
@@ -8347,10 +8364,10 @@
         "DishSumInt": 8554
       },
       {
-        "DishAmountInt": 8723,
+        "DishAmountInt": 8725,
         "DishGroup": "Кофе Терминал",
         "DishName": "Капучино 350 мл ",
-        "DishSumInt": 2602853
+        "DishSumInt": 2603451
       },
       {
         "DishAmountInt": 148,
@@ -10231,7 +10248,7 @@
         "DishSumInt": 1900
       },
       {
-        "DishAmountInt": 249,
+        "DishAmountInt": 250,
         "DishGroup": null,
         "DishName": "Тестовое блюдо",
         "DishSumInt": 43500
@@ -10996,12 +11013,24 @@
         "DishDiscountSumInt": 2304088,
         "DishSumInt": 2596968,
         "OpenDate.Typed": "2026-12-12"
+      },
+      {
+        "DishDiscountSumInt": 518,
+        "DishSumInt": 598,
+        "OpenDate.Typed": "2026-12-13"
       }
     ],
     "summary": []
   },
   "discounts_raw": {
-    "data": [],
+    "data": [
+      {
+        "discount_type": "Кофе по сниженной цене",
+        "gross_sum": 598,
+        "net_sum": 518,
+        "discount_sum": 80
+      }
+    ],
     "summary": []
   }
 }
