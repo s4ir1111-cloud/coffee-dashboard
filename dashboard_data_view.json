@@ -1,18 +1,80 @@
 {
   "date": "2026-12-14",
-  "generated_at": "2026-12-14T05:55:01+05:00",
+  "generated_at": "2026-12-14T07:37:16+05:00",
   "summary": {
-    "revenue": 0,
-    "orders": 0,
-    "avg_check": 0,
+    "revenue": 5343,
+    "orders": 14,
+    "avg_check": 382,
     "yesterday_same_hour_revenue": 0,
     "yesterday_same_hour_orders": 0,
-    "comparison_hour": "04",
-    "discount_pct": null
+    "comparison_hour": "06",
+    "discount_pct": 5.8
   },
-  "points": [],
+  "points": [
+    {
+      "name": "Свердлова",
+      "revenue": 1437,
+      "orders": 4,
+      "avg_check": 359,
+      "yesterday_same_hour_revenue": 0,
+      "yesterday_same_hour_orders": 0
+    },
+    {
+      "name": "Калинка",
+      "revenue": 1375,
+      "orders": 4,
+      "avg_check": 344,
+      "yesterday_same_hour_revenue": 0,
+      "yesterday_same_hour_orders": 0
+    },
+    {
+      "name": "Советская",
+      "revenue": 996,
+      "orders": 2,
+      "avg_check": 498,
+      "yesterday_same_hour_revenue": 0,
+      "yesterday_same_hour_orders": 0
+    },
+    {
+      "name": "Осипенко",
+      "revenue": 568,
+      "orders": 1,
+      "avg_check": 568,
+      "yesterday_same_hour_revenue": 0,
+      "yesterday_same_hour_orders": 0
+    },
+    {
+      "name": "Газпром",
+      "revenue": 359,
+      "orders": 1,
+      "avg_check": 359,
+      "yesterday_same_hour_revenue": 0,
+      "yesterday_same_hour_orders": 0
+    },
+    {
+      "name": "Гагарина",
+      "revenue": 329,
+      "orders": 1,
+      "avg_check": 329,
+      "yesterday_same_hour_revenue": 0,
+      "yesterday_same_hour_orders": 0
+    },
+    {
+      "name": "Арсиб",
+      "revenue": 279,
+      "orders": 1,
+      "avg_check": 279,
+      "yesterday_same_hour_revenue": 0,
+      "yesterday_same_hour_orders": 0
+    }
+  ],
   "yesterday_same_hour_points": [],
-  "hourly": [],
+  "hourly": [
+    {
+      "hour": "07",
+      "revenue": 5343
+    }
+  ],
   "weekly": [
     {
       "date": "2026-12-01",
@@ -110,15 +172,15 @@
       "day_name": "Пн",
       "day_label": "14",
       "date_label": "14.12",
-      "revenue": 0
+      "revenue": 5343
     }
   ],
   "top_items": [
     {
       "name": "Капучино 350 мл",
       "group": "Кофе Терминал",
-      "qty": 9325,
-      "revenue": 2782571
+      "qty": 9327,
+      "revenue": 2783169
     },
     {
       "name": "Шакшука",
@@ -129,8 +191,8 @@
     {
       "name": "Капучино 250 мл",
       "group": "Кофе Терминал",
-      "qty": 3563,
-      "revenue": 849146
+      "qty": 3564,
+      "revenue": 849395
     },
     {
       "name": "Латте 350 мл",
@@ -153,8 +215,8 @@
     {
       "name": "Флэт Уайт 350мл",
       "group": "Кофе Терминал",
-      "qty": 1678,
-      "revenue": 633892
+      "qty": 1680,
+      "revenue": 634650
     },
     {
       "name": "Драник с форелью",
@@ -199,14 +261,14 @@
     {
       "name": "Капучино 350 мл",
       "group": "Кофе Терминал",
-      "qty": 9325,
-      "revenue": 2782571
+      "qty": 9327,
+      "revenue": 2783169
     },
     {
       "name": "Капучино 250 мл",
       "group": "Кофе Терминал",
-      "qty": 3563,
-      "revenue": 849146
+      "qty": 3564,
+      "revenue": 849395
     },
     {
       "name": "Латте 350 мл",
@@ -217,8 +279,8 @@
     {
       "name": "Флэт Уайт 350мл",
       "group": "Кофе Терминал",
-      "qty": 1678,
-      "revenue": 633892
+      "qty": 1680,
+      "revenue": 634650
     },
     {
       "name": "Раф Солёная карамель 350мл",
@@ -229,8 +291,8 @@
   ],
   "plan": {
     "summary": {
-      "mtd_revenue": 25948126,
-      "mtd_orders": 40303,
+      "mtd_revenue": 25953469,
+      "mtd_orders": 40317,
       "mtd_avg_check": 644,
       "plan_month": 85800000,
       "expected_to_date": 38748387,
@@ -254,15 +316,15 @@
       },
       {
         "name": "Свердлова",
-        "mtd_revenue": 1982416,
-        "mtd_orders": 2952,
-        "mtd_avg_check": 672,
+        "mtd_revenue": 1983853,
+        "mtd_orders": 2956,
+        "mtd_avg_check": 671,
         "plan_month": 6100000,
         "expected_to_date": 2754839,
         "pct_of_plan": 32.5,
         "pct_vs_expected": 72.0,
         "avg_check_plan": 626,
-        "pct_avg_check": 107.3
+        "pct_avg_check": 107.2
       },
       {
         "name": "Прео",
@@ -278,13 +340,13 @@
       },
       {
         "name": "Калинка",
-        "mtd_revenue": 1685851,
-        "mtd_orders": 2617,
+        "mtd_revenue": 1687226,
+        "mtd_orders": 2621,
         "mtd_avg_check": 644,
         "plan_month": 5750000,
         "expected_to_date": 2596774,
         "pct_of_plan": 29.3,
-        "pct_vs_expected": 64.9,
+        "pct_vs_expected": 65.0,
         "avg_check_plan": 623,
         "pct_avg_check": 103.4
       },
@@ -314,13 +376,13 @@
       },
       {
         "name": "Советская",
-        "mtd_revenue": 1363132,
-        "mtd_orders": 2194,
+        "mtd_revenue": 1364128,
+        "mtd_orders": 2196,
         "mtd_avg_check": 621,
         "plan_month": 4550000,
         "expected_to_date": 2054839,
         "pct_of_plan": 30.0,
-        "pct_vs_expected": 66.3,
+        "pct_vs_expected": 66.4,
         "avg_check_plan": 591,
         "pct_avg_check": 105.1
       },
@@ -362,13 +424,13 @@
       },
       {
         "name": "Арсиб",
-        "mtd_revenue": 1323505,
-        "mtd_orders": 2244,
+        "mtd_revenue": 1323784,
+        "mtd_orders": 2245,
         "mtd_avg_check": 590,
         "plan_month": 3150000,
         "expected_to_date": 1422581,
         "pct_of_plan": 42.0,
-        "pct_vs_expected": 93.0,
+        "pct_vs_expected": 93.1,
         "avg_check_plan": 560,
         "pct_avg_check": 105.4
       },
@@ -422,15 +484,15 @@
       },
       {
         "name": "Гагарина",
-        "mtd_revenue": 885282,
-        "mtd_orders": 1161,
-        "mtd_avg_check": 763,
+        "mtd_revenue": 885611,
+        "mtd_orders": 1162,
+        "mtd_avg_check": 762,
         "plan_month": 3000000,
         "expected_to_date": 1354839,
         "pct_of_plan": 29.5,
-        "pct_vs_expected": 65.3,
+        "pct_vs_expected": 65.4,
         "avg_check_plan": 772,
-        "pct_avg_check": 98.8
+        "pct_avg_check": 98.7
       },
       {
         "name": "Драмтеатр",
@@ -482,27 +544,27 @@
       },
       {
         "name": "Осипенко",
-        "mtd_revenue": 335173,
-        "mtd_orders": 759,
+        "mtd_revenue": 335741,
+        "mtd_orders": 760,
         "mtd_avg_check": 442,
         "plan_month": 900000,
         "expected_to_date": 406452,
-        "pct_of_plan": 37.2,
-        "pct_vs_expected": 82.5,
+        "pct_of_plan": 37.3,
+        "pct_vs_expected": 82.6,
         "avg_check_plan": 426,
         "pct_avg_check": 103.8
       },
       {
         "name": "Газпром",
-        "mtd_revenue": 322886,
-        "mtd_orders": 1017,
-        "mtd_avg_check": 317,
+        "mtd_revenue": 323245,
+        "mtd_orders": 1018,
+        "mtd_avg_check": 318,
         "plan_month": 850000,
         "expected_to_date": 383871,
         "pct_of_plan": 38.0,
-        "pct_vs_expected": 84.1,
+        "pct_vs_expected": 84.2,
         "avg_check_plan": 284,
-        "pct_avg_check": 111.6
+        "pct_avg_check": 112.0
       }
     ]
   }
