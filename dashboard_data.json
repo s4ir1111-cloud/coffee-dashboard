@@ -1,9 +1,26 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T05:51:52+05:00",
+  "generated_at": "2026-12-16T07:34:19+05:00",
   "month_start": "2026-12-01",
   "sales_raw": {
-    "data": [],
+    "data": [
+      {
+        "Department": "Панорама",
+        "DishDiscountSumInt": 219,
+        "DishSumInt": 249,
+        "HourOpen": "07",
+        "OrderType": "С собой",
+        "UniqOrderId.OrdersCount": 1
+      },
+      {
+        "Department": "Советская",
+        "DishDiscountSumInt": 1355,
+        "DishSumInt": 1425,
+        "HourOpen": "07",
+        "OrderType": "С собой",
+        "UniqOrderId.OrdersCount": 2
+      }
+    ],
     "summary": []
   },
   "sales_yesterday_raw": {
@@ -4207,9 +4224,9 @@
       },
       {
         "Department": "Панорама",
-        "DishDiscountSumInt": 1503501,
-        "DishSumInt": 1706773,
-        "UniqOrderId.OrdersCount": 2410
+        "DishDiscountSumInt": 1503720,
+        "DishSumInt": 1707022,
+        "UniqOrderId.OrdersCount": 2411
       },
       {
         "Department": "Паруса",
@@ -4231,9 +4248,9 @@
       },
       {
         "Department": "Советская",
-        "DishDiscountSumInt": 1569615,
-        "DishSumInt": 1766622,
-        "UniqOrderId.OrdersCount": 2547
+        "DishDiscountSumInt": 1570970,
+        "DishSumInt": 1768047,
+        "UniqOrderId.OrdersCount": 2549
       },
       {
         "Department": "Софилэнд",
@@ -4349,7 +4366,7 @@
         "DishSumInt": 0
       },
       {
-        "DishAmountInt": 9367,
+        "DishAmountInt": 9368,
         "DishGroup": "Молоко Капучино 350мл*",
         "DishName": "- *Молоко Капучино Б",
         "DishSumInt": 0
@@ -6743,7 +6760,7 @@
         "DishSumInt": 637
       },
       {
-        "DishAmountInt": 4059,
+        "DishAmountInt": 4060,
         "DishGroup": "Хлеб на выбор",
         "DishName": "- Хлеб зерновой солодовый 40гр",
         "DishSumInt": 0
@@ -7613,10 +7630,10 @@
         "DishSumInt": 0
       },
       {
-        "DishAmountInt": 131,
+        "DishAmountInt": 132,
         "DishGroup": "*Допы Кухня",
         "DishName": "- форель 20 гр",
-        "DishSumInt": 23529
+        "DishSumInt": 23708
       },
       {
         "DishAmountInt": 23,
@@ -7871,10 +7888,10 @@
         "DishSumInt": 475
       },
       {
-        "DishAmountInt": 1951,
+        "DishAmountInt": 1953,
         "DishGroup": "Кофе Терминал",
         "DishName": "Американо 250 мл ",
-        "DishSumInt": 483899
+        "DishSumInt": 484397
       },
       {
         "DishAmountInt": 5,
@@ -8639,10 +8656,10 @@
         "DishSumInt": 12502
       },
       {
-        "DishAmountInt": 10718,
+        "DishAmountInt": 10719,
         "DishGroup": "Кофе Терминал",
         "DishName": "Капучино 350 мл ",
-        "DishSumInt": 3198508
+        "DishSumInt": 3198807
       },
       {
         "DishAmountInt": 201,
@@ -10223,10 +10240,10 @@
         "DishSumInt": 539
       },
       {
-        "DishAmountInt": 1249,
+        "DishAmountInt": 1250,
         "DishGroup": "Завтраки",
         "DishName": "Скрембл с форелью ",
-        "DishSumInt": 782541
+        "DishSumInt": 783170
       },
       {
         "DishAmountInt": 121,
@@ -11339,10 +11356,10 @@
         "DishSumInt": 25750
       },
       {
-        "DishAmountInt": 508,
+        "DishAmountInt": 509,
         "DishGroup": "Несладкие",
         "DishName": "Яйцо 1 шт",
-        "DishSumInt": 35242
+        "DishSumInt": 35311
       },
       {
         "DishAmountInt": 221,
@@ -11435,12 +11452,24 @@
         "DishDiscountSumInt": 1803800,
         "DishSumInt": 2122879,
         "OpenDate.Typed": "2026-12-15"
+      },
+      {
+        "DishDiscountSumInt": 1574,
+        "DishSumInt": 1674,
+        "OpenDate.Typed": "2026-12-16"
       }
     ],
     "summary": []
   },
   "discounts_raw": {
-    "data": [],
+    "data": [
+      {
+        "discount_type": "Кофе по сниженной цене",
+        "gross_sum": 1674,
+        "net_sum": 1574,
+        "discount_sum": 100
+      }
+    ],
     "summary": []
   }
 }

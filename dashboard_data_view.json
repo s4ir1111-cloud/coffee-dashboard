@@ -1,18 +1,40 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T05:51:52+05:00",
+  "generated_at": "2026-12-16T07:34:19+05:00",
   "summary": {
-    "revenue": 0,
-    "orders": 0,
-    "avg_check": 0,
+    "revenue": 1574,
+    "orders": 3,
+    "avg_check": 525,
     "yesterday_same_hour_revenue": 0,
     "yesterday_same_hour_orders": 0,
-    "comparison_hour": "04",
-    "discount_pct": null
+    "comparison_hour": "06",
+    "discount_pct": 6.0
   },
-  "points": [],
+  "points": [
+    {
+      "name": "Советская",
+      "revenue": 1355,
+      "orders": 2,
+      "avg_check": 678,
+      "yesterday_same_hour_revenue": 0,
+      "yesterday_same_hour_orders": 0
+    },
+    {
+      "name": "Панорама",
+      "revenue": 219,
+      "orders": 1,
+      "avg_check": 219,
+      "yesterday_same_hour_revenue": 0,
+      "yesterday_same_hour_orders": 0
+    }
+  ],
   "yesterday_same_hour_points": [],
-  "hourly": [],
+  "hourly": [
+    {
+      "hour": "07",
+      "revenue": 1574
+    }
+  ],
   "weekly": [
     {
       "date": "2026-12-01",
@@ -124,15 +146,15 @@
       "day_name": "Ср",
       "day_label": "16",
       "date_label": "16.12",
-      "revenue": 0
+      "revenue": 1574
     }
   ],
   "top_items": [
     {
       "name": "Капучино 350 мл",
       "group": "Кофе Терминал",
-      "qty": 10718,
-      "revenue": 3198508
+      "qty": 10719,
+      "revenue": 3198807
     },
     {
       "name": "Шакшука",
@@ -161,8 +183,8 @@
     {
       "name": "Скрембл с форелью",
       "group": "Завтраки",
-      "qty": 1249,
-      "revenue": 782541
+      "qty": 1250,
+      "revenue": 783170
     },
     {
       "name": "Флэт Уайт 350мл",
@@ -193,8 +215,8 @@
     {
       "name": "Скрембл с форелью",
       "group": "Завтраки",
-      "qty": 1249,
-      "revenue": 782541
+      "qty": 1250,
+      "revenue": 783170
     },
     {
       "name": "Драник с форелью",
@@ -213,8 +235,8 @@
     {
       "name": "Капучино 350 мл",
       "group": "Кофе Терминал",
-      "qty": 10718,
-      "revenue": 3198508
+      "qty": 10719,
+      "revenue": 3198807
     },
     {
       "name": "Капучино 250 мл",
@@ -243,8 +265,8 @@
   ],
   "plan": {
     "summary": {
-      "mtd_revenue": 29485123,
-      "mtd_orders": 46152,
+      "mtd_revenue": 29486697,
+      "mtd_orders": 46155,
       "mtd_avg_check": 639,
       "plan_month": 85800000,
       "expected_to_date": 44283871,
@@ -328,13 +350,13 @@
       },
       {
         "name": "Советская",
-        "mtd_revenue": 1569615,
-        "mtd_orders": 2547,
+        "mtd_revenue": 1570970,
+        "mtd_orders": 2549,
         "mtd_avg_check": 616,
         "plan_month": 4550000,
         "expected_to_date": 2348387,
         "pct_of_plan": 34.5,
-        "pct_vs_expected": 66.8,
+        "pct_vs_expected": 66.9,
         "avg_check_plan": 591,
         "pct_avg_check": 104.2
       },
@@ -364,8 +386,8 @@
       },
       {
         "name": "Панорама",
-        "mtd_revenue": 1503501,
-        "mtd_orders": 2410,
+        "mtd_revenue": 1503720,
+        "mtd_orders": 2411,
         "mtd_avg_check": 624,
         "plan_month": 4000000,
         "expected_to_date": 2064516,
