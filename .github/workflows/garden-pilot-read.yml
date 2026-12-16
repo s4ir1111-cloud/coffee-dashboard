@@ -1,0 +1,94 @@
+name: Garden Pilot Read
+on:
+  workflow_dispatch:
+permissions: {}
+jobs:
+  read:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Read and encrypt
+        env:
+          LOGIN: ${{ secrets.IIKO_LOGIN }}
+          PASS: ${{ secrets.IIKO_PASSWORD }}
+          PILOT: ${{ secrets.GARDEN_PILOT_MATCH }}
+        run: |
+          cat > recipient.pem <<'CERT'
+          -----BEGIN CERTIFICATE-----
+          MIID6zCCAlOgAwIBAgITXm1LrRWMibfCWILPRlKBq+HoXDANBgkqhkiG9w0BAQsF
+          ADAWMRQwEgYDVQQDDAtHYXJkZW5QaWxvdDAeFw0yNjEyMTYxMjQwMjNaFw0yNzEy
+          MTYxMjQwMjNaMBYxFDASBgNVBAMMC0dhcmRlblBpbG90MIIBojANBgkqhkiG9w0B
+          AQEFAAOCAY8AMIIBigKCAYEAjboIBR7+yBAB0i6SeTyXEPCgnGu7/s5jKLp1tpPQ
+          Pfo3YGJ4dOFb+fiFgrP5UqTyD5EY9TvzijnFKrm6o2Za26uN/TkHh4EZKNMlSsMj
+          +GyfEojGSJLm3PWMUSOHy40JvckXHXPLVUCQ/arliGMgk5x29SietDF5vgTedXpU
+          lT9wA/aZdbB26q6ssL6PtYOb8FKYC7E1QQVCRah8INpESD+aInWUOw7cyJzCeOy2
+          73HcNAx77wq9cNGA93UzIsqFxu4jiMaHTygxA2cZ3BzCLqNTX0QfYpKGf56mpd/L
+          YOMDqbBYOPWLtGRkl+vB+DMmy7x7e+K017MO/g7sUWiHNFy4z9GW7HOAMh+Arkmk
+          n35nNg7c5aqoFvxvtfl0feYchuAORPFqtp0JJ0gLfa580g0Tyv+LLNge9MlnjOwv
+          VlFpMWJ99wU4iDWc39aqNklnHN/aPbI/SbegQpQrWvEOdMc3ZLpMEPs0Fh54ACRQ
+          K2oD6BWgWGUWB3vJrsm1Qq/ZAgMBAAGjMjAwMB0GA1UdDgQWBBStwEsIGl3acn+8
+          Cdx+8KWb3jyHZDAPBgNVHRMBAf8EBTADAQH/MA0GCSqGSIb3DQEBCwUAA4IBgQBh
+          0Ye5jKbWmg0lCuWdDg113DIrQzGJqGSAd3Jf793hmrY8q0Rzib3lyLyI3Z9iwhPZ
+          foqCZ/FNOG5wVujNdLA1O4i+2KcoFqmkwlCMKsUuAtr0LR2lOxaCkz9JA7KM4Rob
+          vaDgsbLEgDIMkgW1E3dFbReL1rfMJ3+ctrnrq4MImJaeFq35lszWZHMD13ro63p2
+          DTl2TILJzZIKZfm892WbDvL+/4I1xsD22oXtGIMQ5E1+dcW29TvEhCpJLjcE0QHX
+          rAQwX0GpuDrKI5p6PsBzsjujj6Sbzm+r0WFC/CEeRRbylTWXkjidaNRsZ8zX3EoD
+          JxYbIGFr3dpcVCiE49uFLkVtZQw7MQ/xR1CarfVoXMHAlm1fe7xvG7Xz6Jjd9aS9
+          MfDnGfInwH6uPFU75v7fYx0sCD1uMAIeSiulxgjeTJaqTF1Cr0BEBzt3paDR5ngM
+          kUIJyFpTwTSJpxSuUyw4lwbsxZZBtuMww1oPlmEVBuaBd8yH1nPBpAgc3kpyx0s=
+          -----END CERTIFICATE-----
+          CERT
+          python3 - <<'PY'
+          import os,hashlib,datetime as dt,json,subprocess,urllib.request as u,urllib.parse as p
+          host='https://kofeinya-garden-co.iiko.it/resto/api/'
+          import hmac
+          salt,code=map(bytes.fromhex,(os.environ['PILOT'] or ':').split(':'))
+          def matches(value):
+           return hmac.compare_digest(code,hmac.digest(salt,str(value).strip().encode(),'sha256'))
+          today=dt.datetime.now(dt.timezone(dt.timedelta(hours=5))).date()
+          out={'date':str(today),'rows':[],'phase':'auth'}
+          class NoRedirect(u.HTTPRedirectHandler):
+           def redirect_request(self,*a):return None
+          def call(path,params,data=None):
+           req=u.Request(host+path+'?'+p.urlencode(params),data=json.dumps(data).encode() if data else None,headers={'Content-Type':'application/json'})
+           return u.build_opener(NoRedirect).open(req,timeout=60).read()
+          key=''
+          try:
+           key=call('auth',{'login':os.environ['LOGIN'],'pass':hashlib.sha1(os.environ['PASS'].encode()).hexdigest()}).decode().strip()
+           out['phase']='fields'
+           fields=json.loads(call('v2/reports/olap/columns',{'key':key,'reportType':'SALES'}))
+           if isinstance(fields,dict):fields=fields.get("data",fields)
+           if isinstance(fields,list):fields=[x.get("fieldName") or x.get("id") or "" for x in fields]
+           names=['Department','OpenDate.Typed','CloseTime','UniqOrderId.Id','Delivery.CustomerCardNumber','DishName','PayTypes','Storned','OrderDeleted','DeletedWithWriteoff']
+           out['missing']=[n for n in names if n not in fields]
+           out['choices']=[n for n in fields if any(k in n for k in ['UniqOrder','Storn','OrderDeleted','CloseTime','PayTypes'])][:45]
+           if out['missing']:raise ValueError()
+           inc=lambda v:dict(filterType='IncludeValues',values=[v])
+           if not code:raise ValueError()
+           out['phase']='report'
+           filters={'Department':inc('Свердлова'),'OpenDate.Typed':{'filterType':'DateRange','periodType':'CUSTOM','from':str(today-dt.timedelta(days=6)),'to':str(today+dt.timedelta(days=1)),'includeLow':True,'includeHigh':False}}
+           data=json.loads(call('v2/reports/olap',{'key':key},dict(reportType='SALES',groupByRowFields=names,aggregateFields=['DishAmountInt','DishDiscountSumInt'],filters=filters)))['data']
+           out['phase']='verify'
+           ids={}
+           for r in data:
+            if not matches(r.get('Delivery.CustomerCardNumber')) or r.get('Department')!='Свердлова':continue
+            oid=r.get('UniqOrderId.Id')
+            if not oid:continue
+            row={k:r.get(k) for k in names[1:]+['DishAmountInt','DishDiscountSumInt'] if k!='Delivery.CustomerCardNumber'}
+            row['UniqOrderId.Id']=str(ids.setdefault(oid,len(ids)+1))
+            out['rows'].append(row)
+           out['phase']='ok'
+          except Exception as e:out['error']=getattr(e,'code',type(e).__name__)
+          finally:
+           if key:
+            try:call('logout',{'key':key})
+            except Exception:pass
+          subprocess.run(['openssl','cms','-encrypt','-binary','-aes-256-cbc','-outform','DER','-out','result.cms','recipient.pem'],input=json.dumps(out,ensure_ascii=False).encode(),check=True)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: garden-private
+          path: result.cms
+          retention-days: 1
+          if-no-files-found: error
