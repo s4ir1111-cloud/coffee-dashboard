@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "generated_at": "2026-12-17T23:10:52+05:00",
+  "generated_at": "2026-12-17T23:21:26+05:00",
   "month_start": "2026-12-01",
   "sales_raw": {
     "data": [
@@ -2542,6 +2542,14 @@
       },
       {
         "Department": "Океан",
+        "DishDiscountSumInt": 0,
+        "DishSumInt": 429,
+        "HourOpen": "13",
+        "OrderType": "На подносе (Киоск)",
+        "UniqOrderId.OrdersCount": 1
+      },
+      {
+        "Department": "Океан",
         "DishDiscountSumInt": 10325,
         "DishSumInt": 11744,
         "HourOpen": "13",
@@ -2699,6 +2707,22 @@
         "HourOpen": "22",
         "OrderType": "С собой",
         "UniqOrderId.OrdersCount": 6
+      },
+      {
+        "Department": "Океан",
+        "DishDiscountSumInt": 634,
+        "DishSumInt": 906,
+        "HourOpen": "22",
+        "OrderType": "С собой*",
+        "UniqOrderId.OrdersCount": 1
+      },
+      {
+        "Department": "Океан",
+        "DishDiscountSumInt": 265,
+        "DishSumInt": 379,
+        "HourOpen": "23",
+        "OrderType": "С собой",
+        "UniqOrderId.OrdersCount": 1
       },
       {
         "Department": "Осипенко",
@@ -8388,9 +8412,9 @@
       },
       {
         "Department": "Океан",
-        "DishDiscountSumInt": 2888206,
-        "DishSumInt": 3210117,
-        "UniqOrderId.OrdersCount": 4502
+        "DishDiscountSumInt": 2889105,
+        "DishSumInt": 3211831,
+        "UniqOrderId.OrdersCount": 4505
       },
       {
         "Department": "Осипенко",
@@ -11296,10 +11320,10 @@
         "DishSumInt": 116
       },
       {
-        "DishAmountInt": 565,
+        "DishAmountInt": 566,
         "DishGroup": "*Допы Напитки",
         "DishName": "- лимон 10 гр",
-        "DishSumInt": 16635
+        "DishSumInt": 16664
       },
       {
         "DishAmountInt": 12,
@@ -11398,10 +11422,10 @@
         "DishSumInt": 474
       },
       {
-        "DishAmountInt": 73,
+        "DishAmountInt": 74,
         "DishGroup": "*Допы Напитки",
         "DishName": "- мята 2 гр",
-        "DishSumInt": 2847
+        "DishSumInt": 2886
       },
       {
         "DishAmountInt": 1,
@@ -13630,10 +13654,10 @@
         "DishSumInt": 177
       },
       {
-        "DishAmountInt": 788,
+        "DishAmountInt": 789,
         "DishGroup": "Чай Авторский 450",
         "DishName": "Мандариновый пунш 450мл",
-        "DishSumInt": 322882
+        "DishSumInt": 323291
       },
       {
         "DishAmountInt": 3,
@@ -14860,10 +14884,10 @@
         "DishSumInt": 4191
       },
       {
-        "DishAmountInt": 679,
+        "DishAmountInt": 681,
         "DishGroup": "Десерты Терминал",
         "DishName": "Торт Зимняя Вишня",
-        "DishSumInt": 260141
+        "DishSumInt": 260949
       },
       {
         "DishAmountInt": 34,
@@ -15328,10 +15352,10 @@
         "DishSumInt": 1931
       },
       {
-        "DishAmountInt": 379,
+        "DishAmountInt": 380,
         "DishGroup": "Чай Авторский 450",
         "DishName": "Чай Вишневый пирог 450мл",
-        "DishSumInt": 155301
+        "DishSumInt": 155730
       },
       {
         "DishAmountInt": 7,
@@ -15677,8 +15701,8 @@
         "OpenDate.Typed": "2026-12-16"
       },
       {
-        "DishDiscountSumInt": 1865636,
-        "DishSumInt": 2151547,
+        "DishDiscountSumInt": 1866535,
+        "DishSumInt": 2153261,
         "OpenDate.Typed": "2026-12-17"
       }
     ],
@@ -15688,7 +15712,7 @@
     "data": [
       {
         "discount_type": "",
-        "gross_sum": 1437206,
+        "gross_sum": 1437635,
         "net_sum": 1325954,
         "discount_sum": 20151
       },
@@ -15832,9 +15856,9 @@
       },
       {
         "discount_type": "Скидка сотрудника iikoCard",
-        "gross_sum": 51497,
-        "net_sum": 34381,
-        "discount_sum": 13378
+        "gross_sum": 52782,
+        "net_sum": 35280,
+        "discount_sum": 13764
       },
       {
         "discount_type": "Сскидка 30% Республики 245 (World Class)",
