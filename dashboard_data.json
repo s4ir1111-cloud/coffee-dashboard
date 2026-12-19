@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generated_at": "2026-12-19T07:37:42+05:00",
+  "generated_at": "2026-12-19T07:44:12+05:00",
   "month_start": "2026-12-01",
   "sales_raw": {
     "data": [
@@ -8,6 +8,14 @@
         "Department": "Арсиб",
         "DishDiscountSumInt": 349,
         "DishSumInt": 508,
+        "HourOpen": "07",
+        "OrderType": "С собой",
+        "UniqOrderId.OrdersCount": 1
+      },
+      {
+        "Department": "Драмтеатр",
+        "DishDiscountSumInt": 259,
+        "DishSumInt": 339,
         "HourOpen": "07",
         "OrderType": "С собой",
         "UniqOrderId.OrdersCount": 1
@@ -4296,9 +4304,9 @@
       },
       {
         "Department": "Драмтеатр",
-        "DishDiscountSumInt": 1147215,
-        "DishSumInt": 1320860,
-        "UniqOrderId.OrdersCount": 1997
+        "DishDiscountSumInt": 1147474,
+        "DishSumInt": 1321199,
+        "UniqOrderId.OrdersCount": 1998
       },
       {
         "Department": "Европа",
@@ -4714,7 +4722,7 @@
         "DishSumInt": 0
       },
       {
-        "DishAmountInt": 1717,
+        "DishAmountInt": 1718,
         "DishGroup": "Молоко РАФ Солен.кар.",
         "DishName": "- *Молоко Раф Соленая карамель",
         "DishSumInt": 0
@@ -10192,10 +10200,10 @@
         "DishSumInt": 638
       },
       {
-        "DishAmountInt": 1837,
+        "DishAmountInt": 1838,
         "DishGroup": "Рафы 350",
         "DishName": "Раф Солёная карамель 350мл",
-        "DishSumInt": 621173
+        "DishSumInt": 621512
       },
       {
         "DishAmountInt": 725,
@@ -11709,8 +11717,8 @@
         "OpenDate.Typed": "2026-12-18"
       },
       {
-        "DishDiscountSumInt": 3330,
-        "DishSumInt": 3925,
+        "DishDiscountSumInt": 3589,
+        "DishSumInt": 4264,
         "OpenDate.Typed": "2026-12-19"
       }
     ],
@@ -11732,9 +11740,9 @@
       },
       {
         "discount_type": "Кофе по сниженной цене",
-        "gross_sum": 957,
-        "net_sum": 847,
-        "discount_sum": 110
+        "gross_sum": 1296,
+        "net_sum": 1106,
+        "discount_sum": 190
       }
     ],
     "summary": []
