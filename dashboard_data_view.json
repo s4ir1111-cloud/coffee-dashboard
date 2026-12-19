@@ -1,18 +1,64 @@
 {
   "date": "2026-12-19",
-  "generated_at": "2026-12-19T05:49:26+05:00",
+  "generated_at": "2026-12-19T07:37:42+05:00",
   "summary": {
-    "revenue": 0,
-    "orders": 0,
-    "avg_check": 0,
+    "revenue": 3330,
+    "orders": 8,
+    "avg_check": 416,
     "yesterday_same_hour_revenue": 0,
     "yesterday_same_hour_orders": 0,
-    "comparison_hour": "04",
-    "discount_pct": null
+    "comparison_hour": "06",
+    "discount_pct": 9.1
   },
-  "points": [],
+  "points": [
+    {
+      "name": "Свердлова",
+      "revenue": 1703,
+      "orders": 3,
+      "avg_check": 568,
+      "yesterday_same_hour_revenue": 0,
+      "yesterday_same_hour_orders": 0
+    },
+    {
+      "name": "Калинка",
+      "revenue": 663,
+      "orders": 2,
+      "avg_check": 332,
+      "yesterday_same_hour_revenue": 0,
+      "yesterday_same_hour_orders": 0
+    },
+    {
+      "name": "Мельникайте",
+      "revenue": 396,
+      "orders": 1,
+      "avg_check": 396,
+      "yesterday_same_hour_revenue": 0,
+      "yesterday_same_hour_orders": 0
+    },
+    {
+      "name": "Арсиб",
+      "revenue": 349,
+      "orders": 1,
+      "avg_check": 349,
+      "yesterday_same_hour_revenue": 0,
+      "yesterday_same_hour_orders": 0
+    },
+    {
+      "name": "Панорама",
+      "revenue": 219,
+      "orders": 1,
+      "avg_check": 219,
+      "yesterday_same_hour_revenue": 0,
+      "yesterday_same_hour_orders": 0
+    }
+  ],
   "yesterday_same_hour_points": [],
-  "hourly": [],
+  "hourly": [
+    {
+      "hour": "07",
+      "revenue": 3330
+    }
+  ],
   "weekly": [
     {
       "date": "2026-12-01",
@@ -145,15 +191,15 @@
       "day_name": "Сб",
       "day_label": "19",
       "date_label": "19.12",
-      "revenue": 0
+      "revenue": 3330
     }
   ],
   "top_items": [
     {
       "name": "Капучино 350 мл",
       "group": "Кофе Терминал",
-      "qty": 12994,
-      "revenue": 3878052
+      "qty": 12995,
+      "revenue": 3878351
     },
     {
       "name": "Шакшука",
@@ -234,8 +280,8 @@
     {
       "name": "Капучино 350 мл",
       "group": "Кофе Терминал",
-      "qty": 12994,
-      "revenue": 3878052
+      "qty": 12995,
+      "revenue": 3878351
     },
     {
       "name": "Капучино 250 мл",
@@ -264,8 +310,8 @@
   ],
   "plan": {
     "summary": {
-      "mtd_revenue": 35396911,
-      "mtd_orders": 55783,
+      "mtd_revenue": 35400241,
+      "mtd_orders": 55791,
       "mtd_avg_check": 635,
       "plan_month": 85800000,
       "expected_to_date": 52587097,
@@ -289,12 +335,12 @@
       },
       {
         "name": "Свердлова",
-        "mtd_revenue": 2784577,
-        "mtd_orders": 4210,
+        "mtd_revenue": 2786280,
+        "mtd_orders": 4213,
         "mtd_avg_check": 661,
         "plan_month": 6100000,
         "expected_to_date": 3738710,
-        "pct_of_plan": 45.6,
+        "pct_of_plan": 45.7,
         "pct_vs_expected": 74.5,
         "avg_check_plan": 626,
         "pct_avg_check": 105.6
@@ -313,8 +359,8 @@
       },
       {
         "name": "Калинка",
-        "mtd_revenue": 2269994,
-        "mtd_orders": 3563,
+        "mtd_revenue": 2270657,
+        "mtd_orders": 3565,
         "mtd_avg_check": 637,
         "plan_month": 5750000,
         "expected_to_date": 3524194,
@@ -373,20 +419,20 @@
       },
       {
         "name": "Арсиб",
-        "mtd_revenue": 1863803,
-        "mtd_orders": 3158,
+        "mtd_revenue": 1864152,
+        "mtd_orders": 3159,
         "mtd_avg_check": 590,
         "plan_month": 3150000,
         "expected_to_date": 1930645,
         "pct_of_plan": 59.2,
-        "pct_vs_expected": 96.5,
+        "pct_vs_expected": 96.6,
         "avg_check_plan": 560,
         "pct_avg_check": 105.4
       },
       {
         "name": "Панорама",
-        "mtd_revenue": 1834279,
-        "mtd_orders": 2992,
+        "mtd_revenue": 1834498,
+        "mtd_orders": 2993,
         "mtd_avg_check": 613,
         "plan_month": 4000000,
         "expected_to_date": 2451613,
@@ -433,8 +479,8 @@
       },
       {
         "name": "Мельникайте",
-        "mtd_revenue": 1280177,
-        "mtd_orders": 2046,
+        "mtd_revenue": 1280573,
+        "mtd_orders": 2047,
         "mtd_avg_check": 626,
         "plan_month": 2700000,
         "expected_to_date": 1654839,
