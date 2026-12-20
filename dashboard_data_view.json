@@ -1,10 +1,10 @@
 {
   "date": "2026-12-20",
-  "generated_at": "2026-12-20T14:22:58+05:00",
+  "generated_at": "2026-12-20T14:30:19+05:00",
   "summary": {
-    "revenue": 1107101,
-    "orders": 1436,
-    "avg_check": 771,
+    "revenue": 1114736,
+    "orders": 1447,
+    "avg_check": 770,
     "yesterday_same_hour_revenue": 1288153,
     "yesterday_same_hour_orders": 1706,
     "comparison_hour": "13",
@@ -45,9 +45,9 @@
     },
     {
       "name": "Гарден Кофе Тобольск",
-      "revenue": 68449,
-      "orders": 97,
-      "avg_check": 706,
+      "revenue": 72764,
+      "orders": 102,
+      "avg_check": 713,
       "yesterday_same_hour_revenue": 68468,
       "yesterday_same_hour_orders": 102
     },
@@ -85,9 +85,9 @@
     },
     {
       "name": "Гарден Кофе Сургут",
-      "revenue": 53660,
-      "orders": 60,
-      "avg_check": 894,
+      "revenue": 54018,
+      "orders": 61,
+      "avg_check": 886,
       "yesterday_same_hour_revenue": 77726,
       "yesterday_same_hour_orders": 94
     },
@@ -140,6 +140,14 @@
       "yesterday_same_hour_orders": 94
     },
     {
+      "name": "Домашний",
+      "revenue": 34010,
+      "orders": 42,
+      "avg_check": 810,
+      "yesterday_same_hour_revenue": 36795,
+      "yesterday_same_hour_orders": 50
+    },
+    {
       "name": "Мельникайте",
       "revenue": 33945,
       "orders": 45,
@@ -148,18 +156,10 @@
       "yesterday_same_hour_orders": 69
     },
     {
-      "name": "Домашний",
-      "revenue": 32414,
-      "orders": 39,
-      "avg_check": 831,
-      "yesterday_same_hour_revenue": 36795,
-      "yesterday_same_hour_orders": 50
-    },
-    {
       "name": "Драмтеатр",
-      "revenue": 28594,
-      "orders": 51,
-      "avg_check": 561,
+      "revenue": 29960,
+      "orders": 53,
+      "avg_check": 565,
       "yesterday_same_hour_revenue": 39089,
       "yesterday_same_hour_orders": 57
     },
@@ -318,7 +318,7 @@
     },
     {
       "hour": "14",
-      "revenue": 45806
+      "revenue": 53441
     }
   ],
   "weekly": [
@@ -460,21 +460,21 @@
       "day_name": "Вс",
       "day_label": "20",
       "date_label": "20.12",
-      "revenue": 1107101
+      "revenue": 1114736
     }
   ],
   "top_items": [
     {
       "name": "Капучино 350 мл",
       "group": "Кофе Терминал",
-      "qty": 14197.5,
-      "revenue": 4237291
+      "qty": 14200.5,
+      "revenue": 4238188
     },
     {
       "name": "Капучино 250 мл",
       "group": "Кофе Терминал",
-      "qty": 5356,
-      "revenue": 1274173
+      "qty": 5357,
+      "revenue": 1274422
     },
     {
       "name": "Шакшука",
@@ -549,14 +549,14 @@
     {
       "name": "Капучино 350 мл",
       "group": "Кофе Терминал",
-      "qty": 14197.5,
-      "revenue": 4237291
+      "qty": 14200.5,
+      "revenue": 4238188
     },
     {
       "name": "Капучино 250 мл",
       "group": "Кофе Терминал",
-      "qty": 5356,
-      "revenue": 1274173
+      "qty": 5357,
+      "revenue": 1274422
     },
     {
       "name": "Латте 350 мл",
@@ -573,14 +573,14 @@
     {
       "name": "Раф Солёная карамель 350мл",
       "group": "Рафы 350",
-      "qty": 2038,
-      "revenue": 689022
+      "qty": 2041,
+      "revenue": 690039
     }
   ],
   "plan": {
     "summary": {
-      "mtd_revenue": 38921017,
-      "mtd_orders": 60618,
+      "mtd_revenue": 38928652,
+      "mtd_orders": 60629,
       "mtd_avg_check": 642,
       "plan_month": 85800000,
       "expected_to_date": 55354839,
@@ -664,13 +664,13 @@
       },
       {
         "name": "Гарден Кофе Тобольск",
-        "mtd_revenue": 2066077,
-        "mtd_orders": 3173,
+        "mtd_revenue": 2070392,
+        "mtd_orders": 3178,
         "mtd_avg_check": 651,
         "plan_month": 4350000,
         "expected_to_date": 2806452,
-        "pct_of_plan": 47.5,
-        "pct_vs_expected": 73.6,
+        "pct_of_plan": 47.6,
+        "pct_vs_expected": 73.8,
         "avg_check_plan": 680,
         "pct_avg_check": 95.7
       },
@@ -736,15 +736,15 @@
       },
       {
         "name": "Гарден Кофе Сургут",
-        "mtd_revenue": 1502829,
-        "mtd_orders": 2115,
-        "mtd_avg_check": 711,
+        "mtd_revenue": 1503187,
+        "mtd_orders": 2116,
+        "mtd_avg_check": 710,
         "plan_month": 3450000,
         "expected_to_date": 2225806,
         "pct_of_plan": 43.6,
         "pct_vs_expected": 67.5,
         "avg_check_plan": 750,
-        "pct_avg_check": 94.8
+        "pct_avg_check": 94.7
       },
       {
         "name": "Мельникайте",
@@ -784,12 +784,12 @@
       },
       {
         "name": "Драмтеатр",
-        "mtd_revenue": 1257241,
-        "mtd_orders": 2182,
+        "mtd_revenue": 1258607,
+        "mtd_orders": 2184,
         "mtd_avg_check": 576,
         "plan_month": 2950000,
         "expected_to_date": 1903226,
-        "pct_of_plan": 42.6,
+        "pct_of_plan": 42.7,
         "pct_vs_expected": 66.1,
         "avg_check_plan": 565,
         "pct_avg_check": 101.9
@@ -808,13 +808,13 @@
       },
       {
         "name": "Домашний",
-        "mtd_revenue": 1175706,
-        "mtd_orders": 1809,
+        "mtd_revenue": 1177302,
+        "mtd_orders": 1812,
         "mtd_avg_check": 650,
         "plan_month": 2950000,
         "expected_to_date": 1903226,
         "pct_of_plan": 39.9,
-        "pct_vs_expected": 61.8,
+        "pct_vs_expected": 61.9,
         "avg_check_plan": 658,
         "pct_avg_check": 98.8
       },
