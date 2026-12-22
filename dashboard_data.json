@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "generated_at": "2026-12-22T23:09:02+05:00",
+  "generated_at": "2026-12-22T23:23:13+05:00",
   "month_start": "2026-12-01",
   "sales_raw": {
     "data": [
@@ -3270,11 +3270,27 @@
       },
       {
         "Department": "Паруса",
+        "DishDiscountSumInt": 657,
+        "DishSumInt": 696,
+        "HourOpen": "19",
+        "OrderType": "С собой*",
+        "UniqOrderId.OrdersCount": 1
+      },
+      {
+        "Department": "Паруса",
         "DishDiscountSumInt": 5019,
         "DishSumInt": 6836,
         "HourOpen": "20",
         "OrderType": "С собой",
         "UniqOrderId.OrdersCount": 6
+      },
+      {
+        "Department": "Паруса",
+        "DishDiscountSumInt": 0,
+        "DishSumInt": 309,
+        "HourOpen": "22",
+        "OrderType": "С собой",
+        "UniqOrderId.OrdersCount": 1
       },
       {
         "Department": "Преображенский",
@@ -7942,9 +7958,9 @@
       },
       {
         "Department": "Паруса",
-        "DishDiscountSumInt": 2153333,
-        "DishSumInt": 2589852,
-        "UniqOrderId.OrdersCount": 3272
+        "DishDiscountSumInt": 2153990,
+        "DishSumInt": 2590857,
+        "UniqOrderId.OrdersCount": 3274
       },
       {
         "Department": "Преображенский",
@@ -10862,10 +10878,10 @@
         "DishSumInt": 38
       },
       {
-        "DishAmountInt": 358,
+        "DishAmountInt": 359,
         "DishGroup": "*Допы Кухня",
         "DishName": "- курица 50 гр",
-        "DishSumInt": 46322
+        "DishSumInt": 46451
       },
       {
         "DishAmountInt": 31,
@@ -11336,10 +11352,10 @@
         "DishSumInt": 117
       },
       {
-        "DishAmountInt": 65,
+        "DishAmountInt": 66,
         "DishGroup": "*Допы Кухня",
         "DishName": "- сыр Пармезан 10 гр",
-        "DishSumInt": 1885
+        "DishSumInt": 1914
       },
       {
         "DishAmountInt": 23,
@@ -11594,10 +11610,10 @@
         "DishSumInt": 1593
       },
       {
-        "DishAmountInt": 613,
+        "DishAmountInt": 614,
         "DishGroup": "*Допы Кухня",
         "DishName": "- яйцо 1 шт",
-        "DishSumInt": 41567
+        "DishSumInt": 41586
       },
       {
         "DishAmountInt": 3,
@@ -14012,10 +14028,10 @@
         "DishSumInt": 4254
       },
       {
-        "DishAmountInt": 561,
+        "DishAmountInt": 562,
         "DishGroup": "Салаты и горячее",
         "DishName": "Салат с куриным филе, манго и шпинатом",
-        "DishSumInt": 291608
+        "DishSumInt": 292127
       },
       {
         "DishAmountInt": 36,
@@ -14594,10 +14610,10 @@
         "DishSumInt": 26895
       },
       {
-        "DishAmountInt": 1080,
+        "DishAmountInt": 1081,
         "DishGroup": "Десерты Терминал",
         "DishName": "Улитка ореховая с карамелью",
-        "DishSumInt": 333480
+        "DishSumInt": 333789
       },
       {
         "DishAmountInt": 33,
@@ -15436,8 +15452,8 @@
         "OpenDate.Typed": "2026-12-21"
       },
       {
-        "DishDiscountSumInt": 1885262,
-        "DishSumInt": 2202461,
+        "DishDiscountSumInt": 1885919,
+        "DishSumInt": 2203466,
         "OpenDate.Typed": "2026-12-22"
       }
     ],
@@ -15447,7 +15463,7 @@
     "data": [
       {
         "discount_type": "",
-        "gross_sum": 1497284,
+        "gross_sum": 1497593,
         "net_sum": 1358639,
         "discount_sum": 23345
       },
@@ -15501,9 +15517,9 @@
       },
       {
         "discount_type": "iikoCard5 Бонусы Гости",
-        "gross_sum": 306439,
-        "net_sum": 238379,
-        "discount_sum": 51398
+        "gross_sum": 307135,
+        "net_sum": 239036,
+        "discount_sum": 51437
       },
       {
         "discount_type": "iikoCard5 Бонусы Гости, Кофе по сниженной цене",
