@@ -1,14 +1,14 @@
 {
   "date": "2026-12-22",
-  "generated_at": "2026-12-22T17:41:57+05:00",
+  "generated_at": "2026-12-22T17:45:11+05:00",
   "summary": {
-    "revenue": 1513343,
-    "orders": 2379,
-    "avg_check": 636,
+    "revenue": 1517071,
+    "orders": 2383,
+    "avg_check": 637,
     "yesterday_same_hour_revenue": 1202227,
     "yesterday_same_hour_orders": 1971,
     "comparison_hour": "16",
-    "discount_pct": 7.0
+    "discount_pct": 6.9
   },
   "points": [
     {
@@ -77,11 +77,19 @@
     },
     {
       "name": "Гарден Кофе Тобольск",
-      "revenue": 78814,
-      "orders": 111,
-      "avg_check": 710,
+      "revenue": 81525,
+      "orders": 114,
+      "avg_check": 715,
       "yesterday_same_hour_revenue": 61796,
       "yesterday_same_hour_orders": 92
+    },
+    {
+      "name": "Гарден Кофе Сургут",
+      "revenue": 65799,
+      "orders": 89,
+      "avg_check": 739,
+      "yesterday_same_hour_revenue": 55884,
+      "yesterday_same_hour_orders": 74
     },
     {
       "name": "Арсиб",
@@ -90,14 +98,6 @@
       "avg_check": 559,
       "yesterday_same_hour_revenue": 59061,
       "yesterday_same_hour_orders": 108
-    },
-    {
-      "name": "Гарден Кофе Сургут",
-      "revenue": 64782,
-      "orders": 88,
-      "avg_check": 736,
-      "yesterday_same_hour_revenue": 55884,
-      "yesterday_same_hour_orders": 74
     },
     {
       "name": "Панорама",
@@ -343,7 +343,7 @@
     },
     {
       "hour": "17",
-      "revenue": 55121
+      "revenue": 58849
     }
   ],
   "weekly": [
@@ -499,7 +499,7 @@
       "day_name": "Вт",
       "day_label": "22",
       "date_label": "22.12",
-      "revenue": 1513343
+      "revenue": 1517071
     }
   ],
   "top_items": [
@@ -512,26 +512,26 @@
     {
       "name": "Капучино 250 мл",
       "group": "Кофе Терминал",
-      "qty": 5839,
-      "revenue": 1390644
+      "qty": 5841,
+      "revenue": 1391132
     },
     {
       "name": "Комбо завтрак Бариста",
       "group": "Завтраки",
-      "qty": 2624,
-      "revenue": 1390536
+      "qty": 2625,
+      "revenue": 1391105
     },
     {
       "name": "Латте 350 мл",
       "group": "Кофе Терминал",
-      "qty": 4578,
-      "revenue": 1367332
+      "qty": 4579,
+      "revenue": 1367631
     },
     {
       "name": "Шакшука",
       "group": "Завтраки",
-      "qty": 2577,
-      "revenue": 1337463
+      "qty": 2578,
+      "revenue": 1337982
     },
     {
       "name": "Скрембл с форелью",
@@ -556,14 +556,14 @@
     {
       "name": "Комбо завтрак Бариста",
       "group": "Завтраки",
-      "qty": 2624,
-      "revenue": 1390536
+      "qty": 2625,
+      "revenue": 1391105
     },
     {
       "name": "Шакшука",
       "group": "Завтраки",
-      "qty": 2577,
-      "revenue": 1337463
+      "qty": 2578,
+      "revenue": 1337982
     },
     {
       "name": "Скрембл с форелью",
@@ -594,14 +594,14 @@
     {
       "name": "Капучино 250 мл",
       "group": "Кофе Терминал",
-      "qty": 5839,
-      "revenue": 1390644
+      "qty": 5841,
+      "revenue": 1391132
     },
     {
       "name": "Латте 350 мл",
       "group": "Кофе Терминал",
-      "qty": 4578,
-      "revenue": 1367332
+      "qty": 4579,
+      "revenue": 1367631
     },
     {
       "name": "Флэт Уайт 350мл",
@@ -618,8 +618,8 @@
   ],
   "plan": {
     "summary": {
-      "mtd_revenue": 42776534,
-      "mtd_orders": 66666,
+      "mtd_revenue": 42780262,
+      "mtd_orders": 66670,
       "mtd_avg_check": 642,
       "plan_month": 85800000,
       "expected_to_date": 60890323,
@@ -703,13 +703,13 @@
       },
       {
         "name": "Гарден Кофе Тобольск",
-        "mtd_revenue": 2303355,
-        "mtd_orders": 3512,
+        "mtd_revenue": 2306066,
+        "mtd_orders": 3515,
         "mtd_avg_check": 656,
         "plan_month": 4350000,
         "expected_to_date": 3087097,
         "pct_of_plan": 53.0,
-        "pct_vs_expected": 74.6,
+        "pct_vs_expected": 74.7,
         "avg_check_plan": 680,
         "pct_avg_check": 96.5
       },
@@ -775,8 +775,8 @@
       },
       {
         "name": "Гарден Кофе Сургут",
-        "mtd_revenue": 1652488,
-        "mtd_orders": 2330,
+        "mtd_revenue": 1653505,
+        "mtd_orders": 2331,
         "mtd_avg_check": 709,
         "plan_month": 3450000,
         "expected_to_date": 2448387,
