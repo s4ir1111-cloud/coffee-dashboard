@@ -1,9 +1,9 @@
 {
   "date": "2026-12-23",
-  "generated_at": "2026-12-23T22:14:31+05:00",
+  "generated_at": "2026-12-23T22:28:42+05:00",
   "summary": {
-    "revenue": 1952450,
-    "orders": 3230,
+    "revenue": 1957020,
+    "orders": 3239,
     "avg_check": 604,
     "yesterday_same_hour_revenue": 1879920,
     "yesterday_same_hour_orders": 2975,
@@ -12,20 +12,20 @@
   },
   "points": [
     {
+      "name": "Океан",
+      "revenue": 154803,
+      "orders": 241,
+      "avg_check": 642,
+      "yesterday_same_hour_revenue": 155349,
+      "yesterday_same_hour_orders": 225
+    },
+    {
       "name": "Свердлова",
       "revenue": 153163,
       "orders": 248,
       "avg_check": 618,
       "yesterday_same_hour_revenue": 159709,
       "yesterday_same_hour_orders": 238
-    },
-    {
-      "name": "Океан",
-      "revenue": 150892,
-      "orders": 234,
-      "avg_check": 645,
-      "yesterday_same_hour_revenue": 155349,
-      "yesterday_same_hour_orders": 225
     },
     {
       "name": "Видный",
@@ -86,16 +86,16 @@
     {
       "name": "Арсиб",
       "revenue": 94450,
-      "orders": 168,
-      "avg_check": 562,
+      "orders": 169,
+      "avg_check": 559,
       "yesterday_same_hour_revenue": 84442,
       "yesterday_same_hour_orders": 157
     },
     {
       "name": "Панорама",
-      "revenue": 91846,
-      "orders": 178,
-      "avg_check": 516,
+      "revenue": 92505,
+      "orders": 179,
+      "avg_check": 517,
       "yesterday_same_hour_revenue": 92766,
       "yesterday_same_hour_orders": 159
     },
@@ -347,7 +347,7 @@
     },
     {
       "hour": "18",
-      "revenue": 110995
+      "revenue": 111654
     },
     {
       "hour": "19",
@@ -360,6 +360,10 @@
     {
       "hour": "21",
       "revenue": 35221
+    },
+    {
+      "hour": "22",
+      "revenue": 3911
     }
   ],
   "weekly": [
@@ -522,15 +526,15 @@
       "day_name": "Ср",
       "day_label": "23",
       "date_label": "23.12",
-      "revenue": 1952450
+      "revenue": 1957020
     }
   ],
   "top_items": [
     {
       "name": "Капучино 350 мл",
       "group": "Кофе Терминал",
-      "qty": 16556,
-      "revenue": 4941332
+      "qty": 16558,
+      "revenue": 4941930
     },
     {
       "name": "Комбо завтрак Бариста",
@@ -611,8 +615,8 @@
     {
       "name": "Капучино 350 мл",
       "group": "Кофе Терминал",
-      "qty": 16556,
-      "revenue": 4941332
+      "qty": 16558,
+      "revenue": 4941930
     },
     {
       "name": "Капучино 250 мл",
@@ -635,14 +639,14 @@
     {
       "name": "Раф Солёная карамель 350мл",
       "group": "Рафы 350",
-      "qty": 2402,
-      "revenue": 812048
+      "qty": 2403,
+      "revenue": 812387
     }
   ],
   "plan": {
     "summary": {
-      "mtd_revenue": 45102105,
-      "mtd_orders": 70504,
+      "mtd_revenue": 45106675,
+      "mtd_orders": 70513,
       "mtd_avg_check": 640,
       "plan_month": 85800000,
       "expected_to_date": 63658065,
@@ -654,13 +658,13 @@
     "points": [
       {
         "name": "Океан",
-        "mtd_revenue": 3910616,
-        "mtd_orders": 5932,
+        "mtd_revenue": 3914527,
+        "mtd_orders": 5939,
         "mtd_avg_check": 659,
         "plan_month": 8000000,
         "expected_to_date": 5935484,
         "pct_of_plan": 48.9,
-        "pct_vs_expected": 65.9,
+        "pct_vs_expected": 66.0,
         "avg_check_plan": 585,
         "pct_avg_check": 112.6
       },
@@ -751,7 +755,7 @@
       {
         "name": "Арсиб",
         "mtd_revenue": 2315367,
-        "mtd_orders": 3950,
+        "mtd_orders": 3951,
         "mtd_avg_check": 586,
         "plan_month": 3150000,
         "expected_to_date": 2337097,
@@ -762,8 +766,8 @@
       },
       {
         "name": "Панорама",
-        "mtd_revenue": 2266155,
-        "mtd_orders": 3703,
+        "mtd_revenue": 2266814,
+        "mtd_orders": 3704,
         "mtd_avg_check": 612,
         "plan_month": 4000000,
         "expected_to_date": 2967742,
