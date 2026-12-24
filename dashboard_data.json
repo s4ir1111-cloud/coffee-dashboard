@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "generated_at": "2026-12-24T23:39:37+05:00",
+  "generated_at": "2026-12-24T23:53:47+05:00",
   "month_start": "2026-12-01",
   "sales_raw": {
     "data": [
@@ -2877,6 +2877,14 @@
         "UniqOrderId.OrdersCount": 18
       },
       {
+        "Department": "Океан",
+        "DishDiscountSumInt": 160,
+        "DishSumInt": 458,
+        "HourOpen": "23",
+        "OrderType": "С собой",
+        "UniqOrderId.OrdersCount": 1
+      },
+      {
         "Department": "Осипенко",
         "DishDiscountSumInt": 1192,
         "DishSumInt": 1526,
@@ -3427,6 +3435,14 @@
         "HourOpen": "21",
         "OrderType": "С собой",
         "UniqOrderId.OrdersCount": 2
+      },
+      {
+        "Department": "Паруса",
+        "DishDiscountSumInt": 0,
+        "DishSumInt": 429,
+        "HourOpen": "23",
+        "OrderType": "С собой",
+        "UniqOrderId.OrdersCount": 1
       },
       {
         "Department": "Преображенский",
@@ -8580,9 +8596,9 @@
       },
       {
         "Department": "Океан",
-        "DishDiscountSumInt": 4134975,
-        "DishSumInt": 4618941,
-        "UniqOrderId.OrdersCount": 6275
+        "DishDiscountSumInt": 4135135,
+        "DishSumInt": 4619399,
+        "UniqOrderId.OrdersCount": 6276
       },
       {
         "Department": "Осипенко",
@@ -8599,8 +8615,8 @@
       {
         "Department": "Паруса",
         "DishDiscountSumInt": 2378315,
-        "DishSumInt": 2862131,
-        "UniqOrderId.OrdersCount": 3604
+        "DishSumInt": 2862560,
+        "UniqOrderId.OrdersCount": 3605
       },
       {
         "Department": "Преображенский",
@@ -13744,10 +13760,10 @@
         "DishSumInt": 87729
       },
       {
-        "DishAmountInt": 1020,
+        "DishAmountInt": 1021,
         "DishGroup": "Фитнес",
         "DishName": "Куриное филе с зелёной гречкой и гриб/муссом",
-        "DishSumInt": 437880
+        "DishSumInt": 438309
       },
       {
         "DishAmountInt": 114.75,
@@ -16006,10 +16022,10 @@
         "DishSumInt": 377
       },
       {
-        "DishAmountInt": 703,
+        "DishAmountInt": 705,
         "DishGroup": "Десерты Терминал",
         "DishName": "Шу со смородиной",
-        "DishSumInt": 159867
+        "DishSumInt": 160325
       },
       {
         "DishAmountInt": 21,
@@ -16204,8 +16220,8 @@
         "OpenDate.Typed": "2026-12-23"
       },
       {
-        "DishDiscountSumInt": 2165668,
-        "DishSumInt": 2522671,
+        "DishDiscountSumInt": 2165828,
+        "DishSumInt": 2523558,
         "OpenDate.Typed": "2026-12-24"
       }
     ],
@@ -16215,7 +16231,7 @@
     "data": [
       {
         "discount_type": "",
-        "gross_sum": 1700077,
+        "gross_sum": 1700506,
         "net_sum": 1536543,
         "discount_sum": 44566
       },
@@ -16353,9 +16369,9 @@
       },
       {
         "discount_type": "Скидка сотрудника iikoCard",
-        "gross_sum": 38702,
-        "net_sum": 24745,
-        "discount_sum": 10148
+        "gross_sum": 39160,
+        "net_sum": 24905,
+        "discount_sum": 10217
       },
       {
         "discount_type": "Сскидка 30% Республики 245 (World Class)",
