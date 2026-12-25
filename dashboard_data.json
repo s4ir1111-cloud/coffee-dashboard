@@ -1,9 +1,18 @@
 {
   "date": "2026-12-25",
-  "generated_at": "2026-12-25T05:49:21+05:00",
+  "generated_at": "2026-12-25T07:32:17+05:00",
   "month_start": "2026-12-01",
   "sales_raw": {
-    "data": [],
+    "data": [
+      {
+        "Department": "Паруса",
+        "DishDiscountSumInt": 259,
+        "DishSumInt": 678,
+        "HourOpen": "07",
+        "OrderType": "С собой",
+        "UniqOrderId.OrdersCount": 2
+      }
+    ],
     "summary": []
   },
   "sales_yesterday_raw": {
@@ -4453,9 +4462,9 @@
       },
       {
         "Department": "Паруса",
-        "DishDiscountSumInt": 2378315,
-        "DishSumInt": 2862560,
-        "UniqOrderId.OrdersCount": 3605
+        "DishDiscountSumInt": 2378574,
+        "DishSumInt": 2863238,
+        "UniqOrderId.OrdersCount": 3607
       },
       {
         "Department": "Преображенский",
@@ -4589,7 +4598,7 @@
         "DishSumInt": 0
       },
       {
-        "DishAmountInt": 15202,
+        "DishAmountInt": 15203,
         "DishGroup": "Молоко Капучино 350мл*",
         "DishName": "- *Молоко Капучино Б",
         "DishSumInt": 0
@@ -5831,10 +5840,10 @@
         "DishSumInt": 90
       },
       {
-        "DishAmountInt": 891,
+        "DishAmountInt": 892,
         "DishGroup": "Молоко Капучино 350мл*",
         "DishName": "- Кокосовое Капучино Б",
-        "DishSumInt": 71280
+        "DishSumInt": 71360
       },
       {
         "DishAmountInt": 341,
@@ -9101,10 +9110,10 @@
         "DishSumInt": 18424
       },
       {
-        "DishAmountInt": 17384,
+        "DishAmountInt": 17386,
         "DishGroup": "Кофе Терминал",
         "DishName": "Капучино 350 мл ",
-        "DishSumInt": 5188465
+        "DishSumInt": 5189063
       },
       {
         "DishAmountInt": 313,
@@ -11123,7 +11132,7 @@
         "DishSumInt": 6450
       },
       {
-        "DishAmountInt": 542,
+        "DishAmountInt": 546,
         "DishGroup": null,
         "DishName": "Тестовое блюдо",
         "DishSumInt": 122500
@@ -12062,12 +12071,30 @@
         "DishDiscountSumInt": 2165828,
         "DishSumInt": 2523957,
         "OpenDate.Typed": "2026-12-24"
+      },
+      {
+        "DishDiscountSumInt": 259,
+        "DishSumInt": 678,
+        "OpenDate.Typed": "2026-12-25"
       }
     ],
     "summary": []
   },
   "discounts_raw": {
-    "data": [],
+    "data": [
+      {
+        "discount_type": "",
+        "gross_sum": 0,
+        "net_sum": 0,
+        "discount_sum": 0
+      },
+      {
+        "discount_type": "Кофе по сниженной цене",
+        "gross_sum": 678,
+        "net_sum": 259,
+        "discount_sum": 419
+      }
+    ],
     "summary": []
   }
 }
