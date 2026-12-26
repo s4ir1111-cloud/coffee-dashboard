@@ -1,18 +1,38 @@
 {
   "date": "2026-12-26",
-  "generated_at": "2026-12-26T05:50:59+05:00",
+  "generated_at": "2026-12-26T07:33:42+05:00",
   "summary": {
-    "revenue": 0,
-    "orders": 0,
-    "avg_check": 0,
+    "revenue": 408,
+    "orders": 1,
+    "avg_check": 408,
     "yesterday_same_hour_revenue": 0,
-    "yesterday_same_hour_orders": 0,
-    "comparison_hour": "04",
-    "discount_pct": null
+    "yesterday_same_hour_orders": 1,
+    "comparison_hour": "06",
+    "discount_pct": 19.7
   },
-  "points": [],
-  "yesterday_same_hour_points": [],
-  "hourly": [],
+  "points": [
+    {
+      "name": "Видный",
+      "revenue": 408,
+      "orders": 1,
+      "avg_check": 408,
+      "yesterday_same_hour_revenue": 0,
+      "yesterday_same_hour_orders": 0
+    }
+  ],
+  "yesterday_same_hour_points": [
+    {
+      "name": "Панорама",
+      "revenue": 0,
+      "orders": 1
+    }
+  ],
+  "hourly": [
+    {
+      "hour": "07",
+      "revenue": 408
+    }
+  ],
   "weekly": [
     {
       "date": "2026-12-01",
@@ -194,7 +214,7 @@
       "day_name": "Сб",
       "day_label": "26",
       "date_label": "26.12",
-      "revenue": 0
+      "revenue": 408
     }
   ],
   "top_items": [
@@ -237,8 +257,8 @@
     {
       "name": "Флэт Уайт 350мл",
       "group": "Кофе Терминал",
-      "qty": 3224,
-      "revenue": 1218576
+      "qty": 3225,
+      "revenue": 1218955
     },
     {
       "name": "Драник с форелью",
@@ -301,8 +321,8 @@
     {
       "name": "Флэт Уайт 350мл",
       "group": "Кофе Терминал",
-      "qty": 3224,
-      "revenue": 1218576
+      "qty": 3225,
+      "revenue": 1218955
     },
     {
       "name": "Раф Солёная карамель 350мл",
@@ -313,8 +333,8 @@
   ],
   "plan": {
     "summary": {
-      "mtd_revenue": 49585746,
-      "mtd_orders": 77646,
+      "mtd_revenue": 49586154,
+      "mtd_orders": 77647,
       "mtd_avg_check": 639,
       "plan_month": 85800000,
       "expected_to_date": 71961290,
@@ -374,8 +394,8 @@
       },
       {
         "name": "Видный",
-        "mtd_revenue": 3124168,
-        "mtd_orders": 4346,
+        "mtd_revenue": 3124576,
+        "mtd_orders": 4347,
         "mtd_avg_check": 719,
         "plan_month": 5200000,
         "expected_to_date": 4361290,
