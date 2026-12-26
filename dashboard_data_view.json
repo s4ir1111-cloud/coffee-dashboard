@@ -1,21 +1,45 @@
 {
   "date": "2026-12-26",
-  "generated_at": "2026-12-26T07:33:42+05:00",
+  "generated_at": "2026-12-26T07:40:17+05:00",
   "summary": {
-    "revenue": 408,
-    "orders": 1,
-    "avg_check": 408,
+    "revenue": 2122,
+    "orders": 4,
+    "avg_check": 530,
     "yesterday_same_hour_revenue": 0,
     "yesterday_same_hour_orders": 1,
     "comparison_hour": "06",
-    "discount_pct": 19.7
+    "discount_pct": 9.4
   },
   "points": [
+    {
+      "name": "Океан",
+      "revenue": 778,
+      "orders": 1,
+      "avg_check": 778,
+      "yesterday_same_hour_revenue": 0,
+      "yesterday_same_hour_orders": 0
+    },
+    {
+      "name": "Панорама",
+      "revenue": 677,
+      "orders": 1,
+      "avg_check": 677,
+      "yesterday_same_hour_revenue": 0,
+      "yesterday_same_hour_orders": 1
+    },
     {
       "name": "Видный",
       "revenue": 408,
       "orders": 1,
       "avg_check": 408,
+      "yesterday_same_hour_revenue": 0,
+      "yesterday_same_hour_orders": 0
+    },
+    {
+      "name": "Мельникайте",
+      "revenue": 259,
+      "orders": 1,
+      "avg_check": 259,
       "yesterday_same_hour_revenue": 0,
       "yesterday_same_hour_orders": 0
     }
@@ -30,7 +54,7 @@
   "hourly": [
     {
       "hour": "07",
-      "revenue": 408
+      "revenue": 2122
     }
   ],
   "weekly": [
@@ -214,15 +238,15 @@
       "day_name": "Сб",
       "day_label": "26",
       "date_label": "26.12",
-      "revenue": 408
+      "revenue": 2122
     }
   ],
   "top_items": [
     {
       "name": "Капучино 350 мл",
       "group": "Кофе Терминал",
-      "qty": 18264,
-      "revenue": 5451235
+      "qty": 18266,
+      "revenue": 5451833
     },
     {
       "name": "Комбо завтрак Бариста",
@@ -303,8 +327,8 @@
     {
       "name": "Капучино 350 мл",
       "group": "Кофе Терминал",
-      "qty": 18264,
-      "revenue": 5451235
+      "qty": 18266,
+      "revenue": 5451833
     },
     {
       "name": "Капучино 250 мл",
@@ -333,8 +357,8 @@
   ],
   "plan": {
     "summary": {
-      "mtd_revenue": 49586154,
-      "mtd_orders": 77647,
+      "mtd_revenue": 49587868,
+      "mtd_orders": 77650,
       "mtd_avg_check": 639,
       "plan_month": 85800000,
       "expected_to_date": 71961290,
@@ -346,13 +370,13 @@
     "points": [
       {
         "name": "Океан",
-        "mtd_revenue": 4344143,
-        "mtd_orders": 6595,
+        "mtd_revenue": 4344921,
+        "mtd_orders": 6596,
         "mtd_avg_check": 659,
         "plan_month": 8000000,
         "expected_to_date": 6709677,
         "pct_of_plan": 54.3,
-        "pct_vs_expected": 64.7,
+        "pct_vs_expected": 64.8,
         "avg_check_plan": 585,
         "pct_avg_check": 112.6
       },
@@ -454,12 +478,12 @@
       },
       {
         "name": "Панорама",
-        "mtd_revenue": 2505687,
-        "mtd_orders": 4092,
+        "mtd_revenue": 2506364,
+        "mtd_orders": 4093,
         "mtd_avg_check": 612,
         "plan_month": 4000000,
         "expected_to_date": 3354839,
-        "pct_of_plan": 62.6,
+        "pct_of_plan": 62.7,
         "pct_vs_expected": 74.7,
         "avg_check_plan": 609,
         "pct_avg_check": 100.5
@@ -502,8 +526,8 @@
       },
       {
         "name": "Мельникайте",
-        "mtd_revenue": 1736589,
-        "mtd_orders": 2789,
+        "mtd_revenue": 1736848,
+        "mtd_orders": 2790,
         "mtd_avg_check": 623,
         "plan_month": 2700000,
         "expected_to_date": 2264516,
