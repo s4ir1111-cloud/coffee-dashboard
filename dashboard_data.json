@@ -1,9 +1,18 @@
 {
   "date": "2026-12-27",
-  "generated_at": "2026-12-27T05:51:35+05:00",
+  "generated_at": "2026-12-27T07:33:55+05:00",
   "month_start": "2026-12-01",
   "sales_raw": {
-    "data": [],
+    "data": [
+      {
+        "Department": "Мельникайте",
+        "DishDiscountSumInt": 0,
+        "DishSumInt": 0,
+        "HourOpen": "07",
+        "OrderType": "С собой",
+        "UniqOrderId.OrdersCount": 1
+      }
+    ],
     "summary": []
   },
   "sales_yesterday_raw": {
@@ -4187,7 +4196,7 @@
         "Department": "Мельникайте",
         "DishDiscountSumInt": 1807331,
         "DishSumInt": 2049812,
-        "UniqOrderId.OrdersCount": 2906
+        "UniqOrderId.OrdersCount": 2907
       },
       {
         "Department": "Московская",
@@ -11984,12 +11993,24 @@
         "DishDiscountSumInt": 2444187,
         "DishSumInt": 2765270,
         "OpenDate.Typed": "2026-12-26"
+      },
+      {
+        "DishDiscountSumInt": 0,
+        "DishSumInt": 0,
+        "OpenDate.Typed": "2026-12-27"
       }
     ],
     "summary": []
   },
   "discounts_raw": {
-    "data": [],
+    "data": [
+      {
+        "discount_type": "",
+        "gross_sum": 0,
+        "net_sum": 0,
+        "discount_sum": 0
+      }
+    ],
     "summary": []
   }
 }
