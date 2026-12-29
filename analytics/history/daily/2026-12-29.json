@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "date": "2026-12-29",
-  "captured_at": "2026-12-29T04:55:48.580907+00:00",
+  "captured_at": "2026-12-29T04:59:50.085128+00:00",
   "source": {
     "file": "dashboard_data_view.json",
-    "generated_at": "2026-12-29T09:55:47+05:00",
-    "sha256": "d755ead506a6432bc73e6def94c27381c44fb06c4d23d6c33c8b7b4293f621b9",
+    "generated_at": "2026-12-29T09:59:49+05:00",
+    "sha256": "0e677d9669dd636293ecddacfdb3db7bd890f8f2b0064485e29faab021df80cd",
     "age_hours": 0
   },
   "summary": {
-    "revenue": 366814,
-    "orders": 678,
-    "avg_check": 541,
+    "revenue": 371617,
+    "orders": 688,
+    "avg_check": 540,
     "yesterday_same_hour_revenue": 224885,
     "yesterday_same_hour_orders": 421,
     "comparison_hour": "08",
@@ -83,6 +83,14 @@
       "yesterday_same_hour_orders": 17
     },
     {
+      "name": "Гарден Кофе Тобольск",
+      "revenue": 16752,
+      "orders": 30,
+      "avg_check": 558,
+      "yesterday_same_hour_revenue": 13675,
+      "yesterday_same_hour_orders": 23
+    },
+    {
       "name": "Европа",
       "revenue": 16207,
       "orders": 27,
@@ -99,20 +107,20 @@
       "yesterday_same_hour_orders": 21
     },
     {
-      "name": "Гарден Кофе Тобольск",
-      "revenue": 15975,
-      "orders": 28,
-      "avg_check": 571,
-      "yesterday_same_hour_revenue": 13675,
-      "yesterday_same_hour_orders": 23
-    },
-    {
       "name": "Газпром",
       "revenue": 15607,
       "orders": 49,
       "avg_check": 319,
       "yesterday_same_hour_revenue": 11386,
       "yesterday_same_hour_orders": 31
+    },
+    {
+      "name": "Домашний",
+      "revenue": 14737,
+      "orders": 25,
+      "avg_check": 589,
+      "yesterday_same_hour_revenue": 3273,
+      "yesterday_same_hour_orders": 9
     },
     {
       "name": "Мельникайте",
@@ -131,12 +139,12 @@
       "yesterday_same_hour_orders": 20
     },
     {
-      "name": "Домашний",
-      "revenue": 12935,
-      "orders": 21,
-      "avg_check": 616,
-      "yesterday_same_hour_revenue": 3273,
-      "yesterday_same_hour_orders": 9
+      "name": "Гарден Кофе Сургут",
+      "revenue": 12516,
+      "orders": 24,
+      "avg_check": 522,
+      "yesterday_same_hour_revenue": 5139,
+      "yesterday_same_hour_orders": 13
     },
     {
       "name": "Драмтеатр",
@@ -145,14 +153,6 @@
       "avg_check": 437,
       "yesterday_same_hour_revenue": 5091,
       "yesterday_same_hour_orders": 14
-    },
-    {
-      "name": "Гарден Кофе Сургут",
-      "revenue": 10292,
-      "orders": 20,
-      "avg_check": 515,
-      "yesterday_same_hour_revenue": 5139,
-      "yesterday_same_hour_orders": 13
     },
     {
       "name": "Софилэнд",
@@ -397,7 +397,7 @@
       "day_name": "Вт",
       "day_label": "29",
       "date_label": "29.12",
-      "revenue": 366814
+      "revenue": 371617
     }
   ],
   "top_food_mtd": [
@@ -436,8 +436,8 @@
     {
       "name": "Капучино 350 мл",
       "group": "Кофе Терминал",
-      "qty": 20830,
-      "revenue": 6217220
+      "qty": 20833,
+      "revenue": 6218117
     },
     {
       "name": "Капучино 250 мл",
@@ -454,20 +454,20 @@
     {
       "name": "Флэт Уайт 350мл",
       "group": "Кофе Терминал",
-      "qty": 3648,
-      "revenue": 1378862
+      "qty": 3649,
+      "revenue": 1379221
     },
     {
       "name": "Раф Солёная карамель 350мл",
       "group": "Рафы 350",
-      "qty": 3064,
-      "revenue": 1035816
+      "qty": 3065,
+      "revenue": 1036155
     }
   ],
   "plan": {
     "summary": {
-      "mtd_revenue": 56851387,
-      "mtd_orders": 88298,
+      "mtd_revenue": 56856190,
+      "mtd_orders": 88308,
       "mtd_avg_check": 644,
       "plan_month": 85800000,
       "expected_to_date": 80264516,
@@ -551,8 +551,8 @@
       },
       {
         "name": "Гарден Кофе Тобольск",
-        "mtd_revenue": 3052246,
-        "mtd_orders": 4658,
+        "mtd_revenue": 3053023,
+        "mtd_orders": 4660,
         "mtd_avg_check": 655,
         "plan_month": 4350000,
         "expected_to_date": 4069355,
@@ -611,13 +611,13 @@
       },
       {
         "name": "Гарден Кофе Сургут",
-        "mtd_revenue": 2196049,
-        "mtd_orders": 3125,
+        "mtd_revenue": 2198273,
+        "mtd_orders": 3129,
         "mtd_avg_check": 703,
         "plan_month": 3450000,
         "expected_to_date": 3227419,
         "pct_of_plan": 63.7,
-        "pct_vs_expected": 68.0,
+        "pct_vs_expected": 68.1,
         "avg_check_plan": 750,
         "pct_avg_check": 93.7
       },
@@ -683,15 +683,15 @@
       },
       {
         "name": "Домашний",
-        "mtd_revenue": 1699017,
-        "mtd_orders": 2632,
-        "mtd_avg_check": 646,
+        "mtd_revenue": 1700819,
+        "mtd_orders": 2636,
+        "mtd_avg_check": 645,
         "plan_month": 2950000,
         "expected_to_date": 2759677,
-        "pct_of_plan": 57.6,
+        "pct_of_plan": 57.7,
         "pct_vs_expected": 61.6,
         "avg_check_plan": 658,
-        "pct_avg_check": 98.2
+        "pct_avg_check": 98.0
       },
       {
         "name": "Софилэнд",
