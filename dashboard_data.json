@@ -1,9 +1,18 @@
 {
   "date": "2026-12-30",
-  "generated_at": "2026-12-30T05:57:12+05:00",
+  "generated_at": "2026-12-30T07:24:14+05:00",
   "month_start": "2026-12-01",
   "sales_raw": {
-    "data": [],
+    "data": [
+      {
+        "Department": "Новин",
+        "DishDiscountSumInt": 0,
+        "DishSumInt": 0,
+        "HourOpen": "07",
+        "OrderType": "С собой",
+        "UniqOrderId.OrdersCount": 1
+      }
+    ],
     "summary": []
   },
   "sales_yesterday_raw": {
@@ -4327,7 +4336,7 @@
         "Department": "Новин",
         "DishDiscountSumInt": 3205992,
         "DishSumInt": 4203951,
-        "UniqOrderId.OrdersCount": 4687
+        "UniqOrderId.OrdersCount": 4688
       },
       {
         "Department": "Океан",
@@ -12223,12 +12232,24 @@
         "DishDiscountSumInt": 2327830,
         "DishSumInt": 3921333,
         "OpenDate.Typed": "2026-12-29"
+      },
+      {
+        "DishDiscountSumInt": 0,
+        "DishSumInt": 0,
+        "OpenDate.Typed": "2026-12-30"
       }
     ],
     "summary": []
   },
   "discounts_raw": {
-    "data": [],
+    "data": [
+      {
+        "discount_type": "Кофе по сниженной цене",
+        "gross_sum": 0,
+        "net_sum": 0,
+        "discount_sum": 0
+      }
+    ],
     "summary": []
   }
 }

@@ -1,18 +1,32 @@
 {
   "date": "2026-12-30",
-  "generated_at": "2026-12-30T05:57:12+05:00",
+  "generated_at": "2026-12-30T07:24:14+05:00",
   "summary": {
     "revenue": 0,
-    "orders": 0,
+    "orders": 1,
     "avg_check": 0,
     "yesterday_same_hour_revenue": 0,
     "yesterday_same_hour_orders": 0,
-    "comparison_hour": "04",
+    "comparison_hour": "06",
     "discount_pct": null
   },
-  "points": [],
+  "points": [
+    {
+      "name": "Новин",
+      "revenue": 0,
+      "orders": 1,
+      "avg_check": 0,
+      "yesterday_same_hour_revenue": 0,
+      "yesterday_same_hour_orders": 0
+    }
+  ],
   "yesterday_same_hour_points": [],
-  "hourly": [],
+  "hourly": [
+    {
+      "hour": "07",
+      "revenue": 0
+    }
+  ],
   "weekly": [
     {
       "date": "2026-12-01",
@@ -342,7 +356,7 @@
   "plan": {
     "summary": {
       "mtd_revenue": 58812403,
-      "mtd_orders": 91199,
+      "mtd_orders": 91200,
       "mtd_avg_check": 645,
       "plan_month": 85800000,
       "expected_to_date": 83032258,
@@ -415,7 +429,7 @@
       {
         "name": "Новин",
         "mtd_revenue": 3205992,
-        "mtd_orders": 4687,
+        "mtd_orders": 4688,
         "mtd_avg_check": 684,
         "plan_month": 4750000,
         "expected_to_date": 4596774,
