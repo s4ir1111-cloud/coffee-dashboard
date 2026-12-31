@@ -1,9 +1,17 @@
 {
   "date": "2026-12-31",
-  "generated_at": "2026-12-31T07:25:46+05:00",
+  "generated_at": "2026-12-31T07:32:56+05:00",
   "month_start": "2026-12-01",
   "sales_raw": {
     "data": [
+      {
+        "Department": "Видный",
+        "DishDiscountSumInt": 320,
+        "DishSumInt": 429,
+        "HourOpen": "07",
+        "OrderType": "С собой",
+        "UniqOrderId.OrdersCount": 1
+      },
       {
         "Department": "Океан",
         "DishDiscountSumInt": 0,
@@ -4190,9 +4198,9 @@
       },
       {
         "Department": "Видный",
-        "DishDiscountSumInt": 3914439,
-        "DishSumInt": 4382772,
-        "UniqOrderId.OrdersCount": 5327
+        "DishDiscountSumInt": 3914759,
+        "DishSumInt": 4383201,
+        "UniqOrderId.OrdersCount": 5328
       },
       {
         "Department": "Ворлд Класс",
@@ -5232,10 +5240,10 @@
         "DishSumInt": 490
       },
       {
-        "DishAmountInt": 1262,
+        "DishAmountInt": 1263,
         "DishGroup": "Молоко Капучино 350мл*",
         "DishName": "- Безлактозное Капучино Б",
-        "DishSumInt": 63520
+        "DishSumInt": 63570
       },
       {
         "DishAmountInt": 461,
@@ -5700,10 +5708,10 @@
         "DishSumInt": 90
       },
       {
-        "DishAmountInt": 1122,
+        "DishAmountInt": 1123,
         "DishGroup": "Молоко Капучино 350мл*",
         "DishName": "- Кокосовое Капучино Б",
-        "DishSumInt": 89760
+        "DishSumInt": 89840
       },
       {
         "DishAmountInt": 427,
@@ -9114,10 +9122,10 @@
         "DishSumInt": 22372
       },
       {
-        "DishAmountInt": 22260,
+        "DishAmountInt": 22261,
         "DishGroup": "Кофе Терминал",
         "DishName": "Капучино 350 мл ",
-        "DishSumInt": 6643333
+        "DishSumInt": 6643632
       },
       {
         "DishAmountInt": 386,
@@ -12203,8 +12211,8 @@
         "OpenDate.Typed": "2026-12-30"
       },
       {
-        "DishDiscountSumInt": 0,
-        "DishSumInt": 0,
+        "DishDiscountSumInt": 552,
+        "DishSumInt": 728,
         "OpenDate.Typed": "2026-12-31"
       }
     ],
@@ -12217,6 +12225,12 @@
         "gross_sum": 0,
         "net_sum": 0,
         "discount_sum": 0
+      },
+      {
+        "discount_type": "iikoCard5 Бонусы Гости, Кофе по сниженной цене",
+        "gross_sum": 728,
+        "net_sum": 552,
+        "discount_sum": 126
       }
     ],
     "summary": []

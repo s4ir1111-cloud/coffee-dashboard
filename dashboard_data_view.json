@@ -1,16 +1,24 @@
 {
   "date": "2026-12-31",
-  "generated_at": "2026-12-31T07:25:46+05:00",
+  "generated_at": "2026-12-31T07:32:56+05:00",
   "summary": {
-    "revenue": 0,
-    "orders": 1,
-    "avg_check": 0,
+    "revenue": 320,
+    "orders": 2,
+    "avg_check": 160,
     "yesterday_same_hour_revenue": 0,
     "yesterday_same_hour_orders": 0,
     "comparison_hour": "06",
-    "discount_pct": null
+    "discount_pct": 17.3
   },
   "points": [
+    {
+      "name": "Видный",
+      "revenue": 320,
+      "orders": 1,
+      "avg_check": 320,
+      "yesterday_same_hour_revenue": 0,
+      "yesterday_same_hour_orders": 0
+    },
     {
       "name": "Океан",
       "revenue": 0,
@@ -24,7 +32,7 @@
   "hourly": [
     {
       "hour": "07",
-      "revenue": 0
+      "revenue": 320
     }
   ],
   "weekly": [
@@ -243,15 +251,15 @@
       "day_name": "Чт",
       "day_label": "31",
       "date_label": "31.12",
-      "revenue": 0
+      "revenue": 552
     }
   ],
   "top_items": [
     {
       "name": "Капучино 350 мл",
       "group": "Кофе Терминал",
-      "qty": 22260,
-      "revenue": 6643333
+      "qty": 22261,
+      "revenue": 6643632
     },
     {
       "name": "Капучино 250 мл",
@@ -332,8 +340,8 @@
     {
       "name": "Капучино 350 мл",
       "group": "Кофе Терминал",
-      "qty": 22260,
-      "revenue": 6643333
+      "qty": 22261,
+      "revenue": 6643632
     },
     {
       "name": "Капучино 250 мл",
@@ -362,8 +370,8 @@
   ],
   "plan": {
     "summary": {
-      "mtd_revenue": 61219790,
-      "mtd_orders": 94639,
+      "mtd_revenue": 61220110,
+      "mtd_orders": 94640,
       "mtd_avg_check": 647,
       "plan_month": 85800000,
       "expected_to_date": 85800000,
@@ -423,8 +431,8 @@
       },
       {
         "name": "Видный",
-        "mtd_revenue": 3914439,
-        "mtd_orders": 5327,
+        "mtd_revenue": 3914759,
+        "mtd_orders": 5328,
         "mtd_avg_check": 735,
         "plan_month": 5200000,
         "expected_to_date": 5200000,
