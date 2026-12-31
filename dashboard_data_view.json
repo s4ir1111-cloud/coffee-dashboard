@@ -1,18 +1,32 @@
 {
   "date": "2026-12-31",
-  "generated_at": "2026-12-31T05:58:09+05:00",
+  "generated_at": "2026-12-31T07:25:13+05:00",
   "summary": {
     "revenue": 0,
-    "orders": 0,
+    "orders": 1,
     "avg_check": 0,
     "yesterday_same_hour_revenue": 0,
     "yesterday_same_hour_orders": 0,
-    "comparison_hour": "04",
+    "comparison_hour": "06",
     "discount_pct": null
   },
-  "points": [],
+  "points": [
+    {
+      "name": "Океан",
+      "revenue": 0,
+      "orders": 1,
+      "avg_check": 0,
+      "yesterday_same_hour_revenue": 0,
+      "yesterday_same_hour_orders": 0
+    }
+  ],
   "yesterday_same_hour_points": [],
-  "hourly": [],
+  "hourly": [
+    {
+      "hour": "07",
+      "revenue": 0
+    }
+  ],
   "weekly": [
     {
       "date": "2026-12-01",
@@ -349,7 +363,7 @@
   "plan": {
     "summary": {
       "mtd_revenue": 61219790,
-      "mtd_orders": 94638,
+      "mtd_orders": 94639,
       "mtd_avg_check": 647,
       "plan_month": 85800000,
       "expected_to_date": 85800000,
@@ -362,7 +376,7 @@
       {
         "name": "Океан",
         "mtd_revenue": 5466024,
-        "mtd_orders": 8221,
+        "mtd_orders": 8222,
         "mtd_avg_check": 665,
         "plan_month": 8000000,
         "expected_to_date": 8000000,
