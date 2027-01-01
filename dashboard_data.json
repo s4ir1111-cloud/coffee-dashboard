@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "generated_at": "2027-01-01T20:22:04+05:00",
+  "generated_at": "2027-01-01T20:22:28+05:00",
   "month_start": "2027-01-01",
   "sales_raw": {
     "data": [
@@ -1355,6 +1355,14 @@
         "HourOpen": "20",
         "OrderType": "На подносе (Киоск)",
         "UniqOrderId.OrdersCount": 1
+      },
+      {
+        "Department": "Новин",
+        "DishDiscountSumInt": 927,
+        "DishSumInt": 927,
+        "HourOpen": "20",
+        "OrderType": "С собой",
+        "UniqOrderId.OrdersCount": 2
       },
       {
         "Department": "Океан",
@@ -4866,9 +4874,9 @@
       },
       {
         "Department": "Новин",
-        "DishDiscountSumInt": 62271,
-        "DishSumInt": 72486,
-        "UniqOrderId.OrdersCount": 91
+        "DishDiscountSumInt": 63198,
+        "DishSumInt": 73413,
+        "UniqOrderId.OrdersCount": 93
       },
       {
         "Department": "Океан",
@@ -5008,7 +5016,7 @@
         "DishSumInt": 0
       },
       {
-        "DishAmountInt": 522,
+        "DishAmountInt": 523,
         "DishGroup": "Молоко Капучино 350мл*",
         "DishName": "- *Молоко Капучино Б",
         "DishSumInt": 0
@@ -5044,7 +5052,7 @@
         "DishSumInt": 0
       },
       {
-        "DishAmountInt": 56,
+        "DishAmountInt": 57,
         "DishGroup": "Молоко Латте 250мл*",
         "DishName": "- *Молоко Латте 250 мл",
         "DishSumInt": 0
@@ -6250,7 +6258,7 @@
         "DishSumInt": 0
       },
       {
-        "DishAmountInt": 246,
+        "DishAmountInt": 247,
         "DishGroup": "*Допы Напитки",
         "DishName": "- корица молотая ",
         "DishSumInt": 0
@@ -7102,10 +7110,10 @@
         "DishSumInt": 329
       },
       {
-        "DishAmountInt": 577,
+        "DishAmountInt": 578,
         "DishGroup": "Кофе Терминал",
         "DishName": "Капучино 350 мл ",
-        "DishSumInt": 172063
+        "DishSumInt": 172362
       },
       {
         "DishAmountInt": 7,
@@ -7414,10 +7422,10 @@
         "DishSumInt": 129
       },
       {
-        "DishAmountInt": 57,
+        "DishAmountInt": 58,
         "DishGroup": "Кофе Терминал",
         "DishName": "Латте 250 мл ",
-        "DishSumInt": 11902
+        "DishSumInt": 12151
       },
       {
         "DishAmountInt": 3,
@@ -8236,10 +8244,10 @@
         "DishSumInt": 123
       },
       {
-        "DishAmountInt": 56,
+        "DishAmountInt": 57,
         "DishGroup": "Десерты Терминал",
         "DishName": "Торт Зимняя Вишня",
-        "DishSumInt": 21274
+        "DishSumInt": 21653
       },
       {
         "DishAmountInt": 1,
@@ -8643,8 +8651,8 @@
   "sales_weekly_raw": {
     "data": [
       {
-        "DishDiscountSumInt": 1515361,
-        "DishSumInt": 1671869,
+        "DishDiscountSumInt": 1516288,
+        "DishSumInt": 1672796,
         "OpenDate.Typed": "2027-01-01"
       }
     ],
@@ -8654,8 +8662,8 @@
     "data": [
       {
         "discount_type": "",
-        "gross_sum": 1398465,
-        "net_sum": 1313501,
+        "gross_sum": 1399392,
+        "net_sum": 1314428,
         "discount_sum": 8549
       },
       {
