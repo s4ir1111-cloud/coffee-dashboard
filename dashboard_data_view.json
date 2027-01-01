@@ -1,9 +1,9 @@
 {
   "date": "2027-01-01",
-  "generated_at": "2027-01-01T22:43:50+05:00",
+  "generated_at": "2027-01-01T22:57:58+05:00",
   "summary": {
-    "revenue": 1649661,
-    "orders": 2162,
+    "revenue": 1650748,
+    "orders": 2164,
     "avg_check": 763,
     "yesterday_same_hour_revenue": 1715192,
     "yesterday_same_hour_orders": 2158,
@@ -13,9 +13,9 @@
   "points": [
     {
       "name": "Океан",
-      "revenue": 293565,
-      "orders": 388,
-      "avg_check": 757,
+      "revenue": 294652,
+      "orders": 390,
+      "avg_check": 756,
       "yesterday_same_hour_revenue": 189732,
       "yesterday_same_hour_orders": 233
     },
@@ -317,7 +317,7 @@
     },
     {
       "hour": "22",
-      "revenue": 8340
+      "revenue": 9427
     }
   ],
   "weekly": [
@@ -326,15 +326,15 @@
       "day_name": "Пт",
       "day_label": "1",
       "date_label": "01.01",
-      "revenue": 1649661
+      "revenue": 1650748
     }
   ],
   "top_items": [
     {
       "name": "Капучино 350 мл",
       "group": "Кофе Терминал",
-      "qty": 622,
-      "revenue": 185508
+      "qty": 623,
+      "revenue": 185807
     },
     {
       "name": "Латте 350 мл",
@@ -361,16 +361,16 @@
       "revenue": 47654
     },
     {
+      "name": "Раф Карамельное печенье 350мл",
+      "group": "Рафы 350",
+      "qty": 125,
+      "revenue": 42375
+    },
+    {
       "name": "Раф Солёная карамель 350мл",
       "group": "Рафы 350",
       "qty": 125,
       "revenue": 42295
-    },
-    {
-      "name": "Раф Карамельное печенье 350мл",
-      "group": "Рафы 350",
-      "qty": 124,
-      "revenue": 42036
     },
     {
       "name": "Раф Солёная карамель 450мл",
@@ -389,8 +389,8 @@
     {
       "name": "Чизкейк Гарден Классика",
       "group": "Десерты Терминал",
-      "qty": 56,
-      "revenue": 22344
+      "qty": 57,
+      "revenue": 22743
     },
     {
       "name": "Рулет Меренговый с манго",
@@ -415,8 +415,8 @@
     {
       "name": "Капучино 350 мл",
       "group": "Кофе Терминал",
-      "qty": 622,
-      "revenue": 185508
+      "qty": 623,
+      "revenue": 185807
     },
     {
       "name": "Латте 350 мл",
@@ -445,8 +445,8 @@
   ],
   "plan": {
     "summary": {
-      "mtd_revenue": 1649661,
-      "mtd_orders": 2162,
+      "mtd_revenue": 1650748,
+      "mtd_orders": 2164,
       "mtd_avg_check": 763,
       "plan_month": 85800000,
       "expected_to_date": 2767742,
@@ -458,15 +458,15 @@
     "points": [
       {
         "name": "Океан",
-        "mtd_revenue": 293565,
-        "mtd_orders": 388,
-        "mtd_avg_check": 757,
+        "mtd_revenue": 294652,
+        "mtd_orders": 390,
+        "mtd_avg_check": 756,
         "plan_month": 8000000,
         "expected_to_date": 258065,
         "pct_of_plan": 3.7,
-        "pct_vs_expected": 113.8,
+        "pct_vs_expected": 114.2,
         "avg_check_plan": 585,
-        "pct_avg_check": 129.4
+        "pct_avg_check": 129.2
       },
       {
         "name": "Панорама",
@@ -685,18 +685,6 @@
         "pct_avg_check": 132.4
       },
       {
-        "name": "Ворлд Класс",
-        "mtd_revenue": 0,
-        "mtd_orders": 0,
-        "mtd_avg_check": 0,
-        "plan_month": 1850000,
-        "expected_to_date": 59677,
-        "pct_of_plan": 0.0,
-        "pct_vs_expected": 0.0,
-        "avg_check_plan": 512,
-        "pct_avg_check": null
-      },
-      {
         "name": "Газпром",
         "mtd_revenue": 0,
         "mtd_orders": 0,
@@ -706,6 +694,18 @@
         "pct_of_plan": 0.0,
         "pct_vs_expected": 0.0,
         "avg_check_plan": 284,
+        "pct_avg_check": null
+      },
+      {
+        "name": "Ворлд Класс",
+        "mtd_revenue": 0,
+        "mtd_orders": 0,
+        "mtd_avg_check": 0,
+        "plan_month": 1850000,
+        "expected_to_date": 59677,
+        "pct_of_plan": 0.0,
+        "pct_vs_expected": 0.0,
+        "avg_check_plan": 512,
         "pct_avg_check": null
       },
       {
