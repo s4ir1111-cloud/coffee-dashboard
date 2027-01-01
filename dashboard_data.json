@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "generated_at": "2027-01-01T22:15:34+05:00",
+  "generated_at": "2027-01-01T22:29:42+05:00",
   "month_start": "2027-01-01",
   "sales_raw": {
     "data": [
@@ -1662,11 +1662,19 @@
       },
       {
         "Department": "Океан",
-        "DishDiscountSumInt": 598,
-        "DishSumInt": 1146,
+        "DishDiscountSumInt": 358,
+        "DishSumInt": 358,
+        "HourOpen": "22",
+        "OrderType": "На подносе (Киоск)",
+        "UniqOrderId.OrdersCount": 1
+      },
+      {
+        "Department": "Океан",
+        "DishDiscountSumInt": 2687,
+        "DishSumInt": 3468,
         "HourOpen": "22",
         "OrderType": "С собой",
-        "UniqOrderId.OrdersCount": 2
+        "UniqOrderId.OrdersCount": 6
       },
       {
         "Department": "Панорама",
@@ -1819,6 +1827,14 @@
         "HourOpen": "21",
         "OrderType": "С собой",
         "UniqOrderId.OrdersCount": 11
+      },
+      {
+        "Department": "Панорама",
+        "DishDiscountSumInt": 1920,
+        "DishSumInt": 2400,
+        "HourOpen": "21",
+        "OrderType": "С собой*",
+        "UniqOrderId.OrdersCount": 1
       },
       {
         "Department": "Паруса",
@@ -5088,15 +5104,15 @@
       },
       {
         "Department": "Океан",
-        "DishDiscountSumInt": 286054,
-        "DishSumInt": 308578,
-        "UniqOrderId.OrdersCount": 376
+        "DishDiscountSumInt": 288501,
+        "DishSumInt": 311258,
+        "UniqOrderId.OrdersCount": 381
       },
       {
         "Department": "Панорама",
-        "DishDiscountSumInt": 124179,
-        "DishSumInt": 138290,
-        "UniqOrderId.OrdersCount": 149
+        "DishDiscountSumInt": 126099,
+        "DishSumInt": 140690,
+        "UniqOrderId.OrdersCount": 150
       },
       {
         "Department": "Паруса",
@@ -5338,13 +5354,13 @@
         "DishSumInt": 0
       },
       {
-        "DishAmountInt": 88,
+        "DishAmountInt": 89,
         "DishGroup": "Молоко Раф 450",
         "DishName": "- *Молоко Раф 450",
         "DishSumInt": 0
       },
       {
-        "DishAmountInt": 72,
+        "DishAmountInt": 73,
         "DishGroup": "Молоко РАФ Арахис",
         "DishName": "- *Молоко Раф Арахис",
         "DishSumInt": 0
@@ -5734,7 +5750,7 @@
         "DishSumInt": 0
       },
       {
-        "DishAmountInt": 8,
+        "DishAmountInt": 9,
         "DishGroup": "Сиропы/соусы к ванил рафу 450",
         "DishName": "- Ванильный сироп 30г",
         "DishSumInt": 0
@@ -5746,10 +5762,10 @@
         "DishSumInt": 59
       },
       {
-        "DishAmountInt": 4,
+        "DishAmountInt": 5,
         "DishGroup": "*Молоко Холодная Матча",
         "DishName": "- Кокосовая Матча",
-        "DishSumInt": 320
+        "DishSumInt": 400
       },
       {
         "DishAmountInt": 1,
@@ -6154,10 +6170,10 @@
         "DishSumInt": 49
       },
       {
-        "DishAmountInt": 3,
+        "DishAmountInt": 4,
         "DishGroup": "Сиропы",
         "DishName": "- Сироп Мята 20 г",
-        "DishSumInt": 147
+        "DishSumInt": 196
       },
       {
         "DishAmountInt": 1,
@@ -7006,7 +7022,7 @@
         "DishSumInt": 0
       },
       {
-        "DishAmountInt": 3,
+        "DishAmountInt": 4,
         "DishGroup": "Сироп ваниль",
         "DishName": "Без Сиропа",
         "DishSumInt": 0
@@ -7096,10 +7112,10 @@
         "DishSumInt": 4202
       },
       {
-        "DishAmountInt": 3,
+        "DishAmountInt": 4,
         "DishGroup": "Кофе в зернах",
         "DishName": "Бразилия Бэрри 1 кг",
-        "DishSumInt": 7200
+        "DishSumInt": 9600
       },
       {
         "DishAmountInt": 11,
@@ -7108,10 +7124,10 @@
         "DishSumInt": 6450
       },
       {
-        "DishAmountInt": 44,
+        "DishAmountInt": 45,
         "DishGroup": "Десерты Терминал",
         "DishName": "Булка маковая ",
-        "DishSumInt": 9616
+        "DishSumInt": 9835
       },
       {
         "DishAmountInt": 6,
@@ -7144,7 +7160,7 @@
         "DishSumInt": 177
       },
       {
-        "DishAmountInt": 53,
+        "DishAmountInt": 54,
         "DishGroup": "Вместе/Сразу",
         "DishName": "Вместе",
         "DishSumInt": 0
@@ -7348,10 +7364,10 @@
         "DishSumInt": 179
       },
       {
-        "DishAmountInt": 51,
+        "DishAmountInt": 52,
         "DishGroup": "Десерты Терминал",
         "DishName": "Канеле крем соленая карамель",
-        "DishSumInt": 8649
+        "DishSumInt": 8818
       },
       {
         "DishAmountInt": 2,
@@ -7360,10 +7376,10 @@
         "DishSumInt": 458
       },
       {
-        "DishAmountInt": 33,
+        "DishAmountInt": 34,
         "DishGroup": "Десерты Терминал",
         "DishName": "Канеле фисташка",
-        "DishSumInt": 6567
+        "DishSumInt": 6766
       },
       {
         "DishAmountInt": 227,
@@ -7372,7 +7388,7 @@
         "DishSumInt": 55197
       },
       {
-        "DishAmountInt": 17,
+        "DishAmountInt": 18,
         "DishGroup": "Акции кофе в подарок",
         "DishName": "Капучино 250 мл в подарок",
         "DishSumInt": 0
@@ -8080,10 +8096,10 @@
         "DishSumInt": 1287
       },
       {
-        "DishAmountInt": 75,
+        "DishAmountInt": 76,
         "DishGroup": "Рафы 350",
         "DishName": "Раф Арахисовый 350мл",
-        "DishSumInt": 25375
+        "DishSumInt": 25714
       },
       {
         "DishAmountInt": 24,
@@ -8104,10 +8120,10 @@
         "DishSumInt": 18964
       },
       {
-        "DishAmountInt": 15,
+        "DishAmountInt": 16,
         "DishGroup": "Рафы 450",
         "DishName": "Раф Ванильный 450мл",
-        "DishSumInt": 6975
+        "DishSumInt": 7444
       },
       {
         "DishAmountInt": 124,
@@ -8242,10 +8258,10 @@
         "DishSumInt": 5190
       },
       {
-        "DishAmountInt": 13,
+        "DishAmountInt": 14,
         "DishGroup": "Салаты и горячее",
         "DishName": "Салат с тунцом",
-        "DishSumInt": 5967
+        "DishSumInt": 6426
       },
       {
         "DishAmountInt": 1,
@@ -8662,10 +8678,10 @@
         "DishSumInt": 349
       },
       {
-        "DishAmountInt": 5,
+        "DishAmountInt": 6,
         "DishGroup": "Холодные напитки 350",
         "DishName": "Холодная Матча Латте Зеленая ",
-        "DishSumInt": 1155
+        "DishSumInt": 1384
       },
       {
         "DishAmountInt": 1,
@@ -8764,10 +8780,10 @@
         "DishSumInt": 956
       },
       {
-        "DishAmountInt": 3,
+        "DishAmountInt": 4,
         "DishGroup": "Чай листовой",
         "DishName": "Чай Зеленый с Жасмином ",
-        "DishSumInt": 717
+        "DishSumInt": 956
       },
       {
         "DishAmountInt": 2,
@@ -8878,10 +8894,10 @@
         "DishSumInt": 0
       },
       {
-        "DishAmountInt": 27,
+        "DishAmountInt": 28,
         "DishGroup": "Десерты Терминал",
         "DishName": "Шу со смородиной",
-        "DishSumInt": 6183
+        "DishSumInt": 6412
       },
       {
         "DishAmountInt": 22,
@@ -8937,8 +8953,8 @@
   "sales_weekly_raw": {
     "data": [
       {
-        "DishDiscountSumInt": 1640230,
-        "DishSumInt": 1807801,
+        "DishDiscountSumInt": 1644597,
+        "DishSumInt": 1812881,
         "OpenDate.Typed": "2027-01-01"
       }
     ],
@@ -8948,8 +8964,8 @@
     "data": [
       {
         "discount_type": "",
-        "gross_sum": 1502238,
-        "net_sum": 1412843,
+        "gross_sum": 1503294,
+        "net_sum": 1413899,
         "discount_sum": 9147
       },
       {
@@ -8960,9 +8976,9 @@
       },
       {
         "discount_type": "iikoCard",
-        "gross_sum": 22718,
-        "net_sum": 18930,
-        "discount_sum": 1863
+        "gross_sum": 24003,
+        "net_sum": 20039,
+        "discount_sum": 2039
       },
       {
         "discount_type": "iikoCard, iikoCard5 Бонусы Гости",
@@ -8972,9 +8988,9 @@
       },
       {
         "discount_type": "iikoCard5 Бонусы Гости",
-        "gross_sum": 237973,
-        "net_sum": 184865,
-        "discount_sum": 38483
+        "gross_sum": 238312,
+        "net_sum": 185147,
+        "discount_sum": 38540
       },
       {
         "discount_type": "iikoCard5 Бонусы Гости, Подарочный сертификат",
@@ -9002,9 +9018,9 @@
       },
       {
         "discount_type": "Скидка сотрудника iikoCard",
-        "gross_sum": 22810,
-        "net_sum": 14214,
-        "discount_sum": 6044
+        "gross_sum": 25210,
+        "net_sum": 16134,
+        "discount_sum": 6524
       }
     ],
     "summary": []
