@@ -1,40 +1,54 @@
 {
   "date": "2027-01-02",
-  "generated_at": "2027-01-02T04:29:15+05:00",
+  "generated_at": "2027-01-02T07:39:45+05:00",
   "summary": {
-    "revenue": 0,
-    "orders": 0,
-    "avg_check": 0,
+    "revenue": 1308,
+    "orders": 1,
+    "avg_check": 1308,
     "yesterday_same_hour_revenue": 0,
     "yesterday_same_hour_orders": 0,
-    "comparison_hour": "03",
-    "discount_pct": null
+    "comparison_hour": "06",
+    "discount_pct": 0.0
   },
-  "points": [],
+  "points": [
+    {
+      "name": "Океан",
+      "revenue": 1308,
+      "orders": 1,
+      "avg_check": 1308,
+      "yesterday_same_hour_revenue": 0,
+      "yesterday_same_hour_orders": 0
+    }
+  ],
   "yesterday_same_hour_points": [],
-  "hourly": [],
+  "hourly": [
+    {
+      "hour": "07",
+      "revenue": 1308
+    }
+  ],
   "weekly": [
     {
       "date": "2027-01-01",
       "day_name": "Пт",
       "day_label": "1",
       "date_label": "01.01",
-      "revenue": 1656230
+      "revenue": 1657891
     },
     {
       "date": "2027-01-02",
       "day_name": "Сб",
       "day_label": "2",
       "date_label": "02.01",
-      "revenue": 0
+      "revenue": 1308
     }
   ],
   "top_items": [
     {
       "name": "Капучино 350 мл",
       "group": "Кофе Терминал",
-      "qty": 623,
-      "revenue": 185807
+      "qty": 624,
+      "revenue": 186106
     },
     {
       "name": "Латте 350 мл",
@@ -105,18 +119,18 @@
       "revenue": 21147
     },
     {
-      "name": "Кольцо с кремом чиз и солёной карамелью",
-      "group": "Десерты Терминал",
-      "qty": 51,
-      "revenue": 20309
+      "name": "Комбо завтрак Бариста",
+      "group": "Завтраки",
+      "qty": 39,
+      "revenue": 20731
     }
   ],
   "top_drinks": [
     {
       "name": "Капучино 350 мл",
       "group": "Кофе Терминал",
-      "qty": 623,
-      "revenue": 185807
+      "qty": 624,
+      "revenue": 186106
     },
     {
       "name": "Латте 350 мл",
@@ -145,28 +159,28 @@
   ],
   "plan": {
     "summary": {
-      "mtd_revenue": 1656230,
-      "mtd_orders": 2173,
+      "mtd_revenue": 1659199,
+      "mtd_orders": 2178,
       "mtd_avg_check": 762,
       "plan_month": 85800000,
       "expected_to_date": 5535484,
       "pct_of_plan": 1.9,
-      "pct_vs_expected": 29.9,
+      "pct_vs_expected": 30.0,
       "day_of_month": 2,
       "days_in_month": 31
     },
     "points": [
       {
         "name": "Океан",
-        "mtd_revenue": 300134,
-        "mtd_orders": 399,
-        "mtd_avg_check": 752,
+        "mtd_revenue": 301442,
+        "mtd_orders": 400,
+        "mtd_avg_check": 754,
         "plan_month": 8000000,
         "expected_to_date": 516129,
         "pct_of_plan": 3.8,
-        "pct_vs_expected": 58.2,
+        "pct_vs_expected": 58.4,
         "avg_check_plan": 585,
-        "pct_avg_check": 128.5
+        "pct_avg_check": 128.9
       },
       {
         "name": "Панорама",
@@ -182,15 +196,15 @@
       },
       {
         "name": "Прео",
-        "mtd_revenue": 120473,
-        "mtd_orders": 160,
-        "mtd_avg_check": 753,
+        "mtd_revenue": 122134,
+        "mtd_orders": 164,
+        "mtd_avg_check": 745,
         "plan_month": 6650000,
         "expected_to_date": 429032,
         "pct_of_plan": 1.8,
-        "pct_vs_expected": 28.1,
+        "pct_vs_expected": 28.5,
         "avg_check_plan": 675,
-        "pct_avg_check": 111.6
+        "pct_avg_check": 110.4
       },
       {
         "name": "Свердлова",
@@ -385,18 +399,6 @@
         "pct_avg_check": 132.4
       },
       {
-        "name": "Ворлд Класс",
-        "mtd_revenue": 0,
-        "mtd_orders": 0,
-        "mtd_avg_check": 0,
-        "plan_month": 1850000,
-        "expected_to_date": 119355,
-        "pct_of_plan": 0.0,
-        "pct_vs_expected": 0.0,
-        "avg_check_plan": 512,
-        "pct_avg_check": null
-      },
-      {
         "name": "Осипенко",
         "mtd_revenue": 0,
         "mtd_orders": 0,
@@ -418,6 +420,18 @@
         "pct_of_plan": 0.0,
         "pct_vs_expected": 0.0,
         "avg_check_plan": 284,
+        "pct_avg_check": null
+      },
+      {
+        "name": "Ворлд Класс",
+        "mtd_revenue": 0,
+        "mtd_orders": 0,
+        "mtd_avg_check": 0,
+        "plan_month": 1850000,
+        "expected_to_date": 119355,
+        "pct_of_plan": 0.0,
+        "pct_vs_expected": 0.0,
+        "avg_check_plan": 512,
         "pct_avg_check": null
       }
     ]
